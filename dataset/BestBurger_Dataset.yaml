@@ -1,0 +1,450 @@
+SI_102786:
+  - testCaseName        : "SI-102786"
+    testCaseDescription : "Verify the amount of components to be produced in the same cell will be increased even if the threshold limit for that individual component is met when there are 2 main components on same RTM"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "3"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Dubbel QP"
+          selectProductCode     : "1115"
+          updatedProductName    : "Dubbel QP"
+          productQuantity       : "2"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+        
+SI_102759:
+  - testCaseName        : "SI-102759"
+    testCaseDescription : "Verify all cells on RTM monitor will be displayed in LIGHTGRAY colour when parameter 'rtmCellBgdColorEmpty' is defined as LIGHTGRAY, parameter 'rtmMVPEnable' is set to true."
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_102782:
+  - testCaseName        : "SI-102782"
+    testCaseDescription : "Verify on RTM cells, main components will be displayed according to their priorities set in product.db xml"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_102801:
+  - testCaseName        : "SI-102801"
+    testCaseDescription : "Verify cell's background colour will shift to its initial colour when it is bumped off and emptied before threshold is met"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_102803:
+  - testCaseName        : "SI-102803"
+    testCaseDescription : "Verify cell's background colour will shift to its initial colour when it is bumped off and emptied after threshold is met"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "5"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_103319:
+  - testCaseName        : "SI-103319"  
+    testCaseDescription : "Multiple item with same RTM product"
+    executeTest         : "true"
+    checkInOption       : "FC"    
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Dubbel QP"
+          selectProductCode     : "1115"
+          updatedProductName    : "Dubbel QP"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_103321:
+  - testCaseName        : "SI-103321"
+    testCaseDescription : "Verify that same RTM cell is updated for different items with same main components in the different order. (CheeseBurger and BigMac contains the Regular Meat.)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Cheeseburger"
+          selectProductCode     : "2010"
+          updatedProductName    : "Cheeseburger"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_103329:
+  - testCaseName        : "SI-103329"
+    testCaseDescription : "Verify that main components are routed to RTM when the order is stored on DT."
+    executeTest         : "true"
+    checkInOption       : "DT"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Dubbel QP"
+          selectProductCode     : "1115"
+          updatedProductName    : "Dubbel QP"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_102787:
+  - testCaseName        : "SI-102787"
+    testCaseDescription : "Verify separate cells are created for main components with single grill instructions on RTM monitor"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          customization: 
+            - sectionName       : "NO"
+              condiments:
+                - condimentName: "Lök finhackad"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_103317:
+  - testCaseName        : "SI-103317"
+    testCaseDescription : "Verify that appropriate Grill instructions are displayed on RTM cell when Grill item do not affect the main component. (Cheese component affects Patty and salad does not affect patty.)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          customization: 
+            - sectionName       : "NO"
+              condiments:
+                - condimentName: "Lök finhackad"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_103327:
+  - testCaseName        : "SI-103327"
+    testCaseDescription : "Verify that Grilled main components are routed to RTM when the order is Totaled on FC. (Salt is configured as a grill that affects the Regular Meat)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          customization: 
+            - sectionName       : "NO"
+              condiments:
+                - condimentName: "Lök finhackad"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_103340:
+  - testCaseName        : "SI-103340"
+    testCaseDescription : "Verify RTM Monitor cannot be updated voiding an item after its components were routed to the RTM and first bump already occurred."
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Dubbel QP"
+          selectProductCode     : "1115"
+          updatedProductName    : "Dubbel QP"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+      modify:
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+Waste:
+  - testCaseName: "WasteFunctinality_SI_103341"  
+    testCaseDescription: "Verify the order for tender type Take Out"
+    executeTest: "true"
+    checkInOption: "FC"    
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "2"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    isWaste: "true"
+
+    tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_103337:
+  - testCaseName        : "SI-102759"
+    testCaseDescription : "Verify RTM Monitor can be updated voiding an item after its components were routed to the RTM before bump."
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Dubbel QP"
+          selectProductCode     : "1115"
+          updatedProductName    : "Dubbel QP"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+      modify:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_103325:
+  - testCaseName: "SI-103325"
+    testCaseDescription: "Verify that when Grill instructions are removed then only regular meat patty cell is displayed (only one cell displayed on RTM, cell not yet bumped for the first time)"
+    executeTest: "true"
+    checkInOption: "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          customization: 
+            - sectionName: "NO"
+              condiments:
+                - condimentName: "Sallad"
+
+      modify:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+SI_103328:
+  - testCaseName        : "SI-103328"
+    testCaseDescription : "Verify that Grilled main components are routed to RTM when the order is PAID on Kiosk. (Salt is configured as a grill that affects the Regular Meat)"
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeSelection : "before"
+    suggestiveSelling   : "Nej tack"
+    checkInOption       : "FC"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedcategorySelection: "Produkter"
+          productName             : "Big Mac®"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac®"
+          productQuantity         : "1"
+          productEntryType        : "Item" 
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+SI_103331:
+  - testCaseName        : "SI-103331"
+    testCaseDescription : "Verify that the 'only' modifier ('only' ingredient is a composition) is selected, RTM will indicate that all other ingredients that are not part of the plain recipe will be removed."
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          legacyGrill:
+            - sectionName       : "ONLY"
+              condiments:
+                - condimentName: "Sallad"
+      legacyCustomization: true
+
+      modify:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          customization: 
+            - sectionName: "NO"
+              condiments:
+                - condimentName: "Sallad"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"

@@ -1,0 +1,6 @@
+date: "BUSINESS DATE:"
+manager: "MANAGER"
+headerFormat : "SUP-SIGN     MGR.SIGN    ASST/CREW-SIGN"
+reportHeader: "Hourly Sales"
+bodyFormat: "Time      T/C  Prod Sal DT-T/C  DT-Sale"
+Footer: "Printed on"

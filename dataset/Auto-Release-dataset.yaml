@@ -1,0 +1,119 @@
+NormalFlow:
+  - testCaseName: "SI-160932"
+    testCaseDescription: "Auto Release - NormalFlow"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "AUTO"
+
+##############################################################################################################
+
+MultipleProducts:
+  - testCaseName: "SI-160931"
+    testCaseDescription: "Auto Release - Multiple Products"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "AUTO"
+
+##############################################################################################################
+
+EVM:
+  - testCaseName: "SI-160929"
+    testCaseDescription: "Auto Release - EVM"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac &Co"
+          selectProductCode     : "6000"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac &Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          smartReminder         : "true"
+          choices:
+            - choiceSelection : "M Dryck? > M Coca Cola" # 10001007 > 1839
+              choiceCode      : "1839"
+
+            - choiceSelection : "M Tillbehör? > M Pommes" # 10001002 > 1818
+              choiceCode      : "1818"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "AUTO"
+
+##############################################################################################################
+
+ProductOutage:
+  - testCaseName: "SI-160934"
+    testCaseDescription: "Auto Release - Product Outage"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Mellan Vatten"
+          selectProductCode     : "4953"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "AUTO"
+
+##############################################################################################################
+
+Grill:
+  - testCaseName: "SI-160927"
+    testCaseDescription: "Auto Release - Grill"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          # customization:
+          #   - sectionName       : "NO"
+          #     condiments:
+          #       # - condimentName: "Ost Cheddar"
+          #       - condimentName: "Sallad"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "AUTO"
+
+##############################################################################################################

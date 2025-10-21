@@ -1,0 +1,697 @@
+StartOver:
+  - testCaseName: "SI-129289" 
+    testCaseDescription: "Verify start over button on order basket should cancel the order."
+    executeTest: "true"
+    eatingType: "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling: "Nej tack"
+    tableNumber: "1"
+    ngk:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection: "Produkter"
+          updatedcategorySelection: "Produkter"
+          productName: "Big Mac®"
+          selectProductCode: "1100"
+          updatedProductName: "Big Mac®"
+          productQuantity: "1"
+          productEntryType: "Item"
+          # rmhcDonationType: "Nicht heute"
+
+##################################################################################################
+
+CheeseBurgers150:
+  - testCaseName        : "SI-142070" 
+    testCaseDescription : "Verify the order tendering with 150 Cheeseburgers."
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeSelection : "before"
+    suggestiveSelling   : "Nej tack"
+    tableNumber         : "1"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "150"
+          productEntryType        : "Item"
+
+##################################################################################################
+
+SI_129380:
+  - testCaseName        : "SI-129380"
+    testCaseDescription : "Collapse the details."
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeSelection : "before"
+    suggestiveSelling   : "Nej tack"
+    ngk:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection: "Produkter"
+          updatedcategorySelection: "Produkter"
+          productName: "Big Mac®"
+          selectProductCode: "1100"
+          updatedProductName: "Big Mac®"
+          productQuantity: "1"
+          productEntryType: "Item"
+
+##################################################################################################
+
+SI_190708:
+  - testCaseName: "SI_190708"
+    testCaseDescription: "Verify details of product"
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeSelection : "before"
+    suggestiveSelling: "Nej tack"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Big Mac®"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac®"
+          productQuantity         : "1"
+
+##################################################################################################
+
+CustomizeHappyMeal:
+  - testCaseName: "CustomizeHappyMeal"
+    testCaseDescription: "Verify customization screen layout as well as validate various buttons available on the same screen."
+    executeTest        : "true"
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    # rmhcDonation       : "Not Today"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Happy Meal®"
+          updatedCategorySelection: "Happy Meal®"
+          productName             : "Happy Meal® Hamburgare"
+          selectProductCode       : "6102"
+          updatedProductName      : "Happy Meal® Hamburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+      makeitMeal:
+        - mealName: "Happy Meal® Hamburgare"
+          mealProductCode: "6102"
+          mealType: "Happy Meal"
+          choices: 
+            - choiceSelection: "Välj Tillbehör > Äppelklyftor"
+              choiceCode     : "1794"
+            - choiceSelection: "Välj Frukt eller grönt > Äppelklyftor"
+              choiceCode     : "1798"
+            - choiceSelection: "Välj Dryck > Bonaqua® Naturell"
+              choiceCode     : "2014"
+            - choiceSelection: "Välj Bok eller Leksak > Leksak"
+              choiceCode     : "1905"
+          customization:
+            # - sectionName: "Comes With"
+            - sectionName: "Serveras med"
+              condiments:
+                - condimentName: "Senap" #"1417"
+
+##################################################################################################
+
+ShowDetailsCollapse:
+  - testCaseName        : "SI-129341"
+    testCaseDescription : "Collapse the details."
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeSelection : "before"
+    # suggestiveSelling   : "Nej tack"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Big Mac®"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac®"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          crossSelling            : "Nej tack"
+
+        - productReferenceNumber  : "ProductKey_002"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          crossSelling            : "Nej tack"
+
+##################################################################################################
+
+VerifyLanguageOptions:
+  - testCaseName        : "Language Options"
+    testCaseDescription : ""
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeOther     : "Take Away"
+    eatingTypeSelection : "before"
+    languageValidation:
+      - languageName: "English"
+        products:
+          - categorySelection       : "Products"
+            updatedCategorySelection: "Products"
+            productName             : "McFeast"
+          - categorySelection       : "Sides & Snacks"
+            updatedCategorySelection: "Sides & Snacks"
+            productName             : "7 pcs Chili Cheese Tops"
+          - categorySelection       : "Drinks"
+            updatedCategorySelection: "Drinks"
+            productName             : "Sprite® Zero Sugar"
+
+      - languageName: "Svenska"
+        products:
+          - categorySelection       : "Produkter"
+            updatedCategorySelection: "Produkter"
+            productName             : "McFeast®"
+          - categorySelection       : "Tillbehör & Snacks"
+            updatedCategorySelection: "Tillbehör & Snacks"
+            productName             : "7 st Chili Cheese Tops"
+          - categorySelection       : "Drycker"
+            updatedCategorySelection: "Drycker"
+            productName             : "Sprite® Zero Sugar"
+
+##################################################################################################
+
+Composition: 
+  - testCaseName: "SI-129300"
+    testCaseDescription: "Verify the price of the product according to the composition set as cost inclusive or cost exclusive."
+    executeTest        : "true"
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    customization      : "true"
+    ngk:
+      products:
+        - categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName        : "Senap"
+              choiceProductCode : "1417"
+              decrease: "true"
+
+##################################################################################################
+
+ModifyMealChoices:
+  - testCaseName        : "SI-116080"
+    testCaseDescription : "Make It A Meal"
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeSelection : "before"
+    suggestiveSelling   : "Nej tack"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+      # this indentation of make it meal used for makeit meal button of order review page
+      makeitMeal:
+        - mealName: "Cheeseburgare & Co"
+          mealProductCode: "6161"
+          choices: 
+            - choiceSelection: "Välj Tillbehör > Äppelklyftor" #1796
+            - choiceSelection: "Välj Dryck > God Morgon® Apelsinjuice" #1810
+
+      modifyMealChoice:
+        - choiceToModify: "God Morgon® Apelsinjuice"
+          updatedChoice: "God Morgon® Äppeljuice"
+
+##################################################################################################
+
+MakeItAMeal:
+  - testCaseName       : "SI-129341"
+    testCaseDescription: "Make It A Meal"
+    executeTest        : "true"
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+    makeItMeal:
+      - mealName: "Cheeseburgare & Co"
+        mealProductCode: "6161"
+        choices: 
+          - choiceSelection: "Välj Tillbehör > Äppelklyftor" #1796
+          - choiceSelection: "Välj Dryck > God Morgon® Apelsinjuice" #1810
+
+##################################################################################################
+
+ResetChanges:
+  - testCaseName: "ResetChanges" 
+    testCaseDescription: "Verify the price of the product according to the composition set as cost inclusive or cost exclusive."
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    customization      : "true"
+    ngk:
+      products:
+        - categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName        : "Senap"
+              choiceProductCode : "1417"
+              decrease: "true"
+
+##################################################################################################
+
+ModifySingleItemChoice:
+  - testCaseName: "ModifySingleItemChoice"
+    testCaseDescription: "Validate loop steps layout for a single product with choices."
+    executeTest        : "true"
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    # rmhcDonation       : "Not Today"
+    # customization      : "true"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001 "
+          categorySelection       : "Tillbehör & Snacks"
+          updatedCategorySelection: "Tillbehör & Snacks"
+          productName             : "4 st Spicy Chicken McNuggets®"
+          selectProductCode       : "1221"
+          updatedProductName      : "4 st Spicy Chicken McNuggets®"
+          productQuantity         : "1"
+          productEntryType        : "Meal"
+          choices:
+            - choiceSelection: "Välj dipsås > Dip Garlic"   #1758
+
+      modifyChoice:
+        - choiceToModify: "Dip Garlic"
+          updatedChoice: "Dip Cheddar"  #1757
+
+##################################################################################################
+
+ModifyAdditionalMealChoices:
+  - testCaseName       : "ModifyAdditionalMealChoices"
+    testCaseDescription: "ModifyAdditionalMealChoices"
+    executeTest        : "true"
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "9 st Chicken McNuggets®"
+          selectProductCode       : "1210"
+          updatedProductName      : "9 st Chicken McNuggets®"
+          productQuantity         : "1"
+          productEntryType        : "Meal"
+          choices:
+            - choiceSelection: "Välj Meny > 9 st Chicken McNuggets® & Co" # 6055
+            - choiceSelection: "Välj Dryck > God Morgon® Äppeljuice"      # 1811
+            - choiceSelection: "Välj Tillbehör > Äppelklyftor"            # 1796
+            - choiceSelection: "Välj dipsås > Dip Garlic"                 # 1758
+            - choiceSelection: "Välj dipsås > Dip Bearnaise"              # 1756
+
+      modifyadditionalMealChoice:
+        - choiceToModify: "Dip Bearnaise"
+          updatedChoice: "Dip Cheddar"
+
+##################################################################################################
+
+SI_129335: 
+  - testCaseName: "SI_129335" 
+    testCaseDescription: "Validate the display and behavior when selected fixed price value."
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeSelection : "before"
+    suggestiveSelling   : "Nej tack"
+    rmhcDonationType    : "Donera 2.00kr"
+    ngk:
+      products:
+        - categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+##################################################################################################
+
+RmhcOrderMore: 
+  - testCaseName: "SI-115490,SI-115492" 
+    testCaseDescription: "Validate RMHC screen should not show after editing, also in ADA mode."
+    executeTest        : "true"
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    rmhcDonationType   : "Donera 2.00kr"
+    tableNumber: "1"
+    ngk:
+      products:
+        - categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+        - categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Big Mac®"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac®"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+##################################################################################################
+
+RmhcFunc:
+  - testCaseName       : "SI-129341"
+    testCaseDescription: "Validate RMHC screen displayed as a popup."
+    executeTest        : "true"
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    rmhcDonationType   : "Donera 2.00kr"
+    ngk:
+      products:
+        - categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Big Mac®"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac®"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+##################################################################################################
+
+Recall: 
+  - testCaseName: "SI-142070"
+    testCaseDescription : "Verify the order tendering with 150 Cheeseburgers."
+    executeTest         : "true"
+    eatingType          : "Ta med"
+    eatingTypeSelection : "before"
+    suggestiveSelling   : "Nej tack"
+    rmhcDonationType    : "Donera 2.00kr"
+    ngk:
+      products:
+        - categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Big Mac®"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac®"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+##################################################################################################
+
+SI_146690:
+  - testCaseName       : "SI-129380"
+    testCaseDescription: "Verify that Modal Upsell and also verify Timeout popup when the Kiosk is not used"
+    executeTest        : "true"
+    eatingType         : "Ta med"
+    eatingTypeSelection: "before"
+    suggestiveSelling  : "Nej tack"
+    # rmhcDonation       : "Not Today"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+    makeItMeal:
+      - mealName: "Cheeseburgare & Co"
+        mealProductCode: "6161"
+        choices: 
+          - choiceSelection: "Välj Tillbehör > Äppelklyftor" #1796
+          - choiceSelection: "Välj Dryck > God Morgon® Apelsinjuice" #1810
+
+##################################################################################################
+
+SI_142066:
+  - testCaseName        : "SI-142066"
+    testCaseDescription : "Verify table service number from previous order is t displayed, on the n table service current order."
+    executeTest         : "true"
+    eatingType          : "Äta här"
+    updatedeatingtype   : "Ta med"
+    eatingTypeSelection : "before"
+    # rmhcDonation        : "Not Today"
+    tableService        : "123"
+    tableNumber         : "1"
+    suggestiveSelling   : "Nej tack"
+    ngk:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Cheeseburgare"
+          selectProductCode       : "1010"
+          updatedProductName      : "Cheeseburgare"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+##################################################################################################
+
+# DisableRMHC:
+#   - testCaseName: ""
+#     testCaseDescription: ""
+#     eatinType           : "takeout"
+#     executeTest         : "true"
+#     eatingType          : "Ta med"
+#     eatingTypeSelection : "before"
+#     suggestiveSelling   : "Nej tack"
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "QUARTER POUNDER WITH CHEESE 200g ℮ 9 E"
+#           selectProductCode       : "1008"
+#           updatedProductName      : "QUARTER POUNDER WITH CHEESE  BURGER VITA  200G"
+#           productQuantity         : "1"
+#           productEntryType        : "Item"
+
+# SI_129359: 
+#   - testCaseName: "SI_129359" 
+#     testCaseDescription: "Verify behaviour of mandatory table service parameter"
+#     executeTest: "true"
+#     eatingType          : "In restaurant"
+#     eatingTypeSelection : "before"
+#     suggestiveSelling   : "Nej tack"
+#     tableService: "1"
+#     # tableNumber: "1"
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "CHEESEBURGER 113g ℮ 8E"
+#           selectProductCode       : "1010"
+#           updatedProductName      : "CHEESEBURGER"
+#           productQuantity         : "1"
+#           productEntryType        : "Non, article uniquement"
+#           # rmhcDonationType: "Spenden € 1,00"
+
+# SI_115776: 
+#   - testCaseName        : "SI_115776" 
+#     testCaseDescription : "Verify Suggestive Selling Screen displays only the first time the product is added to the order"
+#     executeTest         : "true"
+#     eatingType          : "Ta med"
+#     eatingTypeSelection : "before"
+#     rmhcDonation        : "Not Today"
+#     suggestiveSelling  : "Nej tack"
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "CHEESEBURGER 113g ℮ 8E"
+#           selectProductCode       : "1010"
+#           updatedProductName      : "CHEESEBURGER"
+#           productQuantity         : "1"
+#           productEntryType        : "Item"
+
+#         - productReferenceNumber  : "ProductKey_002"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "QUARTER POUNDER WITH CHEESE 200g ℮ 9 E"
+#           selectProductCode       : "1008"
+#           updatedProductName      : "QUARTER POUNDER WITH CHEESE  BURGER VITA  200G"
+#           productQuantity         : "1"
+#           productEntryType        : "Item"
+#       SuggestiveChoice            : "SOS MAIONEZA"
+
+# suggestiveSelling:
+#   - testCaseName: "suggestiveSelling"
+#     testCaseDescription: "Verify Suggestive Selling Feature"
+#     executeTest        : "true"
+#     eatingType         : "Ta med"
+#     eatingTypeSelection: "before"
+#     rmhcDonation       : "Not Today"
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "CHEESEBURGER 113g ℮ 8E"
+#           selectProductCode       : "1010"
+#           updatedProductName      : "CHEESEBURGER"
+#           productQuantity         : "1"
+#           productEntryType        : "Item"
+
+#       SuggestiveChoice: "SOS MAIONEZA"
+
+# suggestiveSellingOutage:
+#   - testCaseName        : "SI-115739-129321"
+#     testCaseDescription : "Suggestive Selling Outage"
+#     executeTest         : "true"
+#     eatingType          : "Ta med"
+#     eatingTypeSelection : "before"
+#     suggestiveSelling   : "Nej tack"
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "QUARTER POUNDER WITH CHEESE 200g ℮ 9 E"
+#           selectProductCode       : "1008"
+#           updatedProductName      : "QUARTER POUNDER WITH CHEESE  BURGER VITA  200G"
+#           productQuantity         : "1"
+#           productEntryType        : "Non, article uniquement"
+#       SuggestiveChoice            : "PLACINTA CU ZMEURA SI PIERSICI 70G"
+
+# SI_146689: 
+#   - testCaseName: "SI-142070" 
+#     testCaseDescription: "Verify the order tendering with 150 Cheeseburgers."
+#     executeTest: "true"
+#     eatingType          : "Ta med"
+#     eatingTypeSelection : "before"
+#     suggestiveSelling   : "Nej tack"
+#     # tableNumber: "1"
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "CHEESEBURGER 113g ℮ 8E"
+#           selectProductCode       : "1010"
+#           updatedProductName      : "CHEESEBURGER"
+#           productQuantity         : "1"
+#           productEntryType        : "Non, article uniquement"   
+
+# Warning: 
+#   - testCaseName: "SI-142070" 
+#     testCaseDescription: "Verify the order tendering with 150 Cheeseburgers."  
+#     executeTest         : "true"
+#     eatingType          : "Ta med"
+#     eatingTypeSelection : "before"
+#     suggestiveSelling   : "Nej tack"
+#     tableNumber         : "1"
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "CHEESEBURGER 113g ℮ 8E"
+#           selectProductCode       : "1010"
+#           updatedProductName      : "CHEESEBURGER"
+#           productQuantity         : "150"
+#           productEntryType        : "Item"                 
+
+# Logo:
+#   - testCaseName        : "SI-129341" 
+#     testCaseDescription : "Start Over"
+#     executeTest         : "true"
+#     eatingType          : "Ta med"
+#     eatingTypeSelection : "before"
+#     suggestiveSelling   : "Nej tack"
+  
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "CHEESEBURGER 113g ℮ 8E"
+#           selectProductCode       : "1010"
+#           updatedProductName      : "CHEESEBURGER"
+#           productQuantity         : "1"
+#           productEntryType        : "Non, article uniquement"
+
+# SI_129371:
+#   - testCaseName        : "SI-129371"
+#     testCaseDescription : "Validate portion options for composition components MaxQuantity"
+#     executeTest         : "true"
+#     eatingType          : "Ta med"
+#     eatingTypeSelection : "before"
+#     suggestiveSelling   : "Nej tack"
+#     customizations      : "true"
+#     ngk:
+#       products:
+#         - productReferenceNumber  : "ProductKey_001"
+#           categorySelection       : "Burgeri"
+#           updatedCategorySelection: "Burgeri"
+#           productName             : "CHEESEBURGER 113g ℮ 8E"
+#           selectProductCode       : "1010"
+#           updatedProductName      : "CHEESEBURGER"
+#           productQuantity         : "1"
+#           productEntryType        : "Non, article uniquement"
+#           customChoice:
+#             - choiceName        : "BACON"
+#               composition       : "true" 
+
+# ProductOutage:
+#   - testCaseName        : "SI-129304"
+#     testCaseDescription : "Verify outage functionality for a product and also when category/ Group/ family/ ingredient are set to outage."
+#     executeTest         : "true"
+#     eatingType          : "Ta med"
+#     eatingTypeSelection : "before"
+#     suggestiveSelling   : "Nej tack"
+#     customization       : "true"
+#     ngk:
+#       products:
+#         #Products on outage needs to be given below
+#         - productReferenceNumber: "ProductKey_001"
+#           categorySelection     : "Burgeri"
+#           productName           : "MC PUISOR"
+#           selectProductCode     : "1054"
+#           productEntryType      : "Item"
+
+##################################################################################################

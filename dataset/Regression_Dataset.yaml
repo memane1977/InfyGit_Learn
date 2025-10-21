@@ -1,0 +1,761 @@
+# #######################################################################################################
+# ##Dataset Name should be proper in terms of context
+# ##Any existing data in this dataset should not be changed without permission. if anything trial is required , create temporary dataset file in local system and try on that.
+# ##No other dataset should be megred to centralized repository
+# #######################################################################################################      
+
+TenderTypeEatIn:
+  - testCaseName: "TenderTypeEatIn"  
+    testCaseDescription: "Verify the order for tender type Eat In"
+    executeTest: "true"
+    checkInOption: "FC" 
+    tableNumber: "120"   
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "2"
+          productEntryType      : "Item"
+
+    eatingType: "eatin" 
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+TenderTypeTakeOut:
+  - testCaseName: "TenderTypeTakeOut"  
+    testCaseDescription: "Verify the order for tender type Take Out"
+    executeTest: "true"
+    checkInOption: "FC"    
+    np6:
+      products:
+      - productReferenceNumber: "ProductKey_001"
+        categorySelection     : "Lunch (ERC)"
+        productName           : "Big Mac"
+        selectProductCode     : "1100"
+        updatedProductName    : "Big Mac"
+        productQuantity       : "2"
+        productEntryType      : "Item"
+          
+    eatingType: "takeout"
+    # rmhcDonation: "cancel"  #optional values are [false,true,cancel]  #can be removed if RMHC is not applicable in the market
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+VoidLine:
+  - testCaseName: "VoidLine"  
+    testCaseDescription: "Verify void line"
+    executeTest: "true"
+    checkInOption: "FC"    
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Hamburgare"
+          selectProductCode     : "1000"
+          updatedProductName    : "Hamburgare"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout" 
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+KVSIndicators:
+  - testCaseName        : "KVSIndicators"
+    testCaseDescription : "Verify the KVSIndicators functionality"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Hamburgare"
+          selectProductCode     : "1000"
+          updatedProductName    : "Hamburgare"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+GrillFunc:
+  - testCaseName        : "Grill"
+    testCaseDescription : "Verify the Grill functionality"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          customization: 
+            - sectionName: "NO"
+              condiments:
+                - condimentName: "Sallad" 
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+DenomnationCashout:
+  - testcaseName        : "SI-116412"
+    testCaseDescription : "Verify denominations keys as per the Market"
+    executeTest         : "true"
+    checkOutType        : "counter"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Lunch (ERC)"
+          productName             : "Big Mac"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "DOLLAR50EXACT"
+        - tenderType: "exactCash"
+
+# #######################################################################################################
+
+CrewMeal:
+  - testCaseName        : "CrewMeal"
+    testCaseDescription : "Verifying Crew Discount Functionality"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Hamburgare"
+          selectProductCode     : "1000"
+          updatedProductName    : "Hamburgare"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    eatingType: "takeout" 
+    tenderSelection:
+      denomination:
+        - tenderType: "CrewMeal"
+          discountType: "Employee Meal"
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+MixedTendering:
+  - testcaseName        : "SI-116412"
+    testCaseDescription : "Verify Mixed Tendering  as per the Market"
+    executeTest         : "true"
+    checkOutType        : "counter"
+    checkInOption       : "FC"
+    mixTendering        : "true"
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Lunch (ERC)"
+          productName             : "Big Mac"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac"
+          productQuantity         : "2"
+          productEntryType        : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "DOLLAR20EXACT"
+        - tenderType: "exactCash"
+
+# #######################################################################################################
+
+PromoOrder:
+  - testCaseName: "PromoOrder"   
+    testCaseDescription: "Verifying Promo Order Functionality" 
+    executeTest: "true"
+    checkInOption: "FC"  
+    #tableNumber: "10"   
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "2"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Hamburgare"
+          selectProductCode     : "1000"
+          updatedProductName    : "Hamburgare"
+          productQuantity       : "2"
+          productEntryType      : "Item"
+
+    eatingType: "TAKEOUT"         
+    specialFunctions: 
+       - action: "PromoOrder"
+         checkInType: "TAKEOUT"   
+
+# #######################################################################################################
+
+PromoItem:
+  - testCaseName        : "SI-116345"
+    testCaseDescription : "Verifying Promo Item Functionality"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Hamburgare"
+          selectProductCode     : "1000"
+          updatedProductName    : "Hamburgare"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          specialFunctions:
+            - action: "PromoItem"
+              promoItemQty: "1"
+              productReferenceNumber: "ProductKey_002"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash" 
+
+# #######################################################################################################  
+
+HiloHaloOrder:
+  - testCaseName        : "HILOHALO"
+    testCaseDescription : "Sale products exceeding HILO and HALO liMINUS and validate manager authentication popup"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    skim                : ""
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "101"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# ####################################################################################################### 
+
+ReductionBeforeTotal:
+  - testCaseName        : "SI-115579"
+    testCaseDescription : "Reduction Before Total"
+    executeTest         : "true"
+    checkOutType        : "counter"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "8"
+          productEntryType      : "Item"
+
+      modifyProducts:    # for modify customizaton
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "4"
+          productEntryType      : "Item"
+          actionName            : "update-existing-product"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+      - tenderType: "exactcash" 
+
+# #######################################################################################################  
+
+ReductionAfterTotal:
+  - testCaseName        : "SI-115579"
+    testCaseDescription : "Reduction After Total"
+    executeTest         : "true"
+    checkOutType        : "counter"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "9"
+          productEntryType      : "Item"
+
+      modifyProducts:    # for modify customizaton
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "3"
+          productEntryType      : "Item"
+          actionName            : "update-existing-product"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################  
+
+Overring:
+  - testCaseName        : "Overring"
+    testCaseDescription : "Verify the order for tender type Take Out"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          categorySelection       : "Lunch (ERC)"
+          productName             : "Big Mac"
+          selectProductCode       : "1100"
+          updatedProductName      : "Big Mac"
+          productQuantity         : "2"
+          productEntryType        : "Item"
+
+    eatingType: "takeout"
+    specialFunction: "overring"
+    tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+# #######################################################################################################  
+
+refund:
+  - testCaseName: "Registring Refund"
+    testCaseDescription: "Registring Refund"
+    executeTest: "true"
+    checkInOption: "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "2"
+          productEntryType      : "Item"
+          
+    eatingType: "takeout"
+    specialFunction: "Refund"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################  
+
+Waste:
+  - testCaseName: "Waste"  
+    testCaseDescription: "Verify the order for tender type Take Out"
+    executeTest: "true"
+    checkInOption: "FC"    
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "2"
+          productEntryType      : "Item"
+
+    eatingType: "takeout"
+    isWaste: "true"
+
+    tenderSelection:
+        denomination:
+          - tenderType: "exactcash" 
+
+# #######################################################################################################  
+
+dayStartRefund:
+- testCaseName: "dayStartRefund" 
+  testCaseDescription: "Verify the refund order for tender type Take Out"
+  executeTest: "true"
+  checkInOption: "FC"    
+  np6:
+    products:
+      - productReferenceNumber  : "ProductKey_001"
+        categorySelection       : "Lunch (ERC)"
+        productName             : "Tpl CHB"
+        selectProductCode       : "1157"
+        updatedProductName      : "Tpl CHB"
+        productQuantity         : "2"
+        productEntryType        : "Item"
+        refundProductName       : "Tpl CHB"
+        
+  eatingType: "takeout"
+  specialFunction: "Refund"
+  tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+RegularGrill:
+  - testCaseName: "SI-116320"   
+    testCaseDescription: "Verify the Regular grill screen on pressing Grill button, also grilling options are added from Regular grill screen" 
+    executeTest: "true"
+    checkInOption: "FC"    
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          legacyGrill: 
+            - sectionName: "ONLY"
+              condiments:
+                - condimentName: "Sallad"           
+      legacyCustomization: true
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+      - tenderType: "exactcash"
+
+# #######################################################################################################
+
+RMHC:
+  - testCaseName: "RMHC"
+    testCaseDescription: ""
+    executeTest: "true"
+    checkInOption: "FC"
+    RmhcDonation: "true"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "2"
+          productEntryType      : "Item"
+   
+    eatingType: "takeout"
+    RmhcDonationType:
+      donationAmt: "5"
+      buttonNum: "5"
+
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+ShowPriceFunc:
+  - testCaseName: "ShowPriceFunc"   
+    testCaseDescription: "Validating Show Price Functionality" 
+    executeTest: "true"
+    checkInOption: "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+      - tenderType: "exactcash"
+
+# #######################################################################################################
+
+ShowPrice:  
+  - testCaseName: "Show Price"  
+    testCaseDescription: "Show Price"
+    executeTest: "true"
+    checkInOption: "FC"    
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+
+# #######################################################################################################
+
+MakeMealBreakMeal:
+  - testCaseName: "MakeMealBreakMeal" 
+    testCaseDescription: "Verify the Make meal and Break Meal functionality"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    tableNumber: "120"
+    np6:
+      products: 
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac & Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          choices:
+            - choiceSelection   : "M Dryck? > M Coca Cola"
+              choiceCode        : "1839"
+              floatProduct      : "true"
+            - choiceSelection   : "M Tillbehör? > M Pommes"
+              choiceCode        : "1818"
+              floatProduct      : "true"
+              
+    makeMeal: "true"
+
+    # breakMeal:  #breakmeal btn not present
+    #   - productReferenceNumber: "ProductKey_001"
+    #     categorySelection     : "Lunch Beef Menu"
+    #     productName           : "Big Mac"
+    #     selectProductCode     : "2007"
+    #     productQuantity       : "1"
+
+    eatingType: "TAKEOUT"
+    tenderSelection:
+    denomination:
+      - tenderType: "exactcash"
+
+# #######################################################################################################
+
+choiceReminder:
+  - testCaseName: "ChoiceReminder" 
+    testCaseDescription: ""
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    tableNumber  : "14"
+    np6:
+      products: 
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac & Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          choices:
+            - choiceSelection   : "M Dryck? > M Coca Cola"
+              choiceCode        : "10001007 > 1839"
+              floatProduct      : "true"
+            - choiceSelection   : "M Tillbehör? > M Pommes"
+              choiceCode        : "10001002 > 1818"
+              floatProduct      : "true"
+
+    makeMeal: "true"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+ClearEVMChoice:
+  - testCaseName: "ClearChoice" 
+    testCaseDescription: "Verify that user is able to clear the choice of EVM items or product"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    tableNumber: "120"
+    np6:
+      products: 
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac & Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          choices:
+            - choiceSelection   : "M Dryck? > M Coca Cola"
+              choiceCode        : "1839"
+              floatProduct      : "true"
+            - choiceSelection   : "M Tillbehör? > M Pommes"
+              choiceCode        : "1818"
+              floatProduct      : "true"
+
+    makeMeal: "true"
+
+    clearChoice:
+        productReferenceNumber: "ProductKey_001"
+        choiceToClear         : "M Coca Cola"
+        choiceToSelect        : "M Dryck? > M Fanta"
+        floatProduct          : "true"
+        choiceCode            : "1842"
+
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+      - tenderType: "exactcash"
+
+# #######################################################################################################
+
+ProductOutage:
+  - testcaseName: "SI-115634"
+    testCaseDescription: "Verify Product Outage functionality under Manager menu"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"  
+          categorySelection       : "Lunch (ERC)"         
+          productName             : "Lättmjölk"
+          selectProductCode       : "4900"
+          updatedProductName      : "Lättmjölk"
+          productQuantity: "1"
+          productEntryType: "Item"
+          
+    eatingType: "TAKEOUT"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# ########################################## DT Scenarios #############################################################
+
+InsertOrder:
+  - testcaseName: "SI-115538"
+    testCaseDescription: "Verify the Insert Order functionality for DT/CS"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "CS"
+    np6:
+      products: 
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)" 
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          
+    eatingType: "TAKEOUT"
+    expoTouchBump: "true"
+    insertOrder: "true"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"
+
+# #######################################################################################################
+
+orderStatus:
+  - testCaseName: "orderStatus"   
+    testCaseDescription: "Validating status display Functionality on kvs" 
+    executeTest: "true"
+    checkInOption: "FC"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch (ERC)"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+    eatingType: "takeout"
+    tenderSelection:
+      denomination:
+      - tenderType: "exactcash"
+
+# ###########################################################################################
+
+SI_115539:
+  - testcaseName: "SI-115539"
+    testCaseDescription: "Swap Order"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    np6:
+      products: 
+        - productReferenceNumber: "ProductKey_001"
+          categorySelection     : "Lunch Screen"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          updatedProductName    : "Big Mac"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    multiOrder: "false"
+    eatingType: "TAKEOUT"
+    tenderSelection:
+      denomination:
+        - tenderType: "exactcash"

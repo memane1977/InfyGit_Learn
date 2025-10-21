@@ -1,0 +1,3830 @@
+SI_205430:
+  - testCaseName        : "SI-205430"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "2PS"
+      offerName      : "LIT_AUT_2PS(Al-a-Carte)"      
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac®"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "2.00"
+
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_182888:
+  - testCaseName        : "SI-182888"
+    testCaseDescription : "(FC - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "B2G1"
+      offerName      : "LIT_AUT_B2G1(Al-a-Carte)"
+      selectProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+
+      getProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_182880:
+  - testCaseName        : "SI-182880"
+    testCaseDescription : "(Kiosk) (3PS) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer (MSE-6559)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "3PS"
+      offerName      : "LIT_AUT_3PS(Al-a-Carte&EVM)"
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      etnderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_106173:
+  - testCaseName        : "SI-106173"
+    testCaseDescription : "(NGK- Ungated Scan) - (Any Template) - Verify that user should be able to add RMHC donation (if applicable for market) without affecting CLR offer discount in ADA mode."
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "DOP$"
+      offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "1.00"
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105855:
+  - testCaseName        : "SI-105855"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "Nuggets"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "OD%"
+      offerName      : "LIT_AUT_OD%(Nuggets)"
+      selectProduct:
+      getProduct:
+        - productName       : "4 McNuggets"
+          productQuantity   : "1"
+          selectProductCode : "1205"
+          choice: 
+            - choiceName: "Dip Garlic"
+              choiceCode: "1758"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount: "20P"
+
+SI_105619:
+  - testCaseName        : "SI-105619"
+    testCaseDescription : "(NGK - Gated Scan) (OrderDiscount%) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "OD%"
+      offerName      : "LIT_AUT_OD%(Al-a-Carte&EVM)"
+      getProduct:
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount: "20P"
+
+SI_105618:
+  - testCaseName        : "SI-105618"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "OD%"
+      offerName      : "LIT_AUT_OD%(HM)"
+      selectProduct:
+      getProduct:
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount: "20P"
+
+SI_105616:
+  - testCaseName        : "SI-105616"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "OD%"
+      offerName      : "LIT_AUT_OD%(Drinks)"
+      selectProduct:
+      getProduct:
+        - productName       : "Lättmjölk"
+          productQuantity   : "1"
+          selectProductCode : "4900"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount: "50P"
+
+SI_105612:
+  - testCaseName        : "SI-105612"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "OD%"
+      offerName      : "LIT_AUT_OD%(Al-a-Carte)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount: "20P"
+
+SI_105611:
+  - testCaseName        : "SI-105611"
+    testCaseDescription :
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "OD$"
+      offerName      : "LIT_AUT_OD$(Al-a-Carte&EVM)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount: "2.00"
+
+SI_86019:
+  - testCaseName        : "SI_86019"
+    testCaseDescription : "(NGK - Ungated Scan) - (Any Template) - User should not be able to redeem XXX offer in a restaurant with invalid product id setup in Plexure"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "InvalidProductID"
+      selectProduct:
+        - productName       : "InvalidProductID"
+          productQuantity   : "1"
+          selectProductCode : "06666"
+      getProduct:
+
+    np6:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_146692: #testcase doesn't requires np6 section
+  - testCaseName        : "SI-146692"
+    testCaseDescription : "SI-146692"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGO%"
+      offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "McFeast"
+          productQuantity   : "1"
+          selectProductCode : "1130"
+          offerPrice        : "10P"
+
+    np6:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_129433:
+  - testCaseName        : "SI-129433"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "2PS"
+      offerName      : "LIT_AUT_2PS(Drinks)"
+      selectProduct:
+      getProduct:
+        - productName       : "Lättmjölk"
+          productQuantity   : "1"
+          selectProductCode : "4900"
+          offerPrice        : "1.00"
+
+        - productName       : "M Cola Zero"
+          productQuantity   : "1"
+          selectProductCode : "4355"
+          offerPrice        : "1.00"
+
+    np6:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105606:
+  - testCaseName        : "SI-105606"
+    testCaseDescription :
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HHM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "OD$"
+      offerName      : "LIT_AUT_OD$(HM)"
+      selectProduct:
+      getProduct:
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "takeout"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount: "3.00"
+
+SI_105600:
+  - testCaseName        : "SI-105600"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "5PS"
+      offerName      : "LIT_AUT_5PS(Al-a-Carte&HM)"
+      selectProduct:
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+        - productName       : "McChicken"
+          productQuantity   : "1"
+          selectProductCode : "1271"
+          offerPrice        : "2.00"
+
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "4.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105599:
+  - testCaseName        : "SI-105599"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "Nuggets"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "5PS"
+      offerName      : "LIT_AUT_5PS(Nuggets)"
+      selectProduct:
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+        - productName       : "Chickenburger"
+          productQuantity   : "1"
+          selectProductCode : "1271"
+          offerPrice        : "2.00"
+
+        - productName       : "4 McNuggets"
+          productQuantity   : "1"
+          selectProductCode : "1205"
+          offerPrice        : "1.00"
+          choice: 
+            - choiceName: "Dip Garlic"
+              choiceCode: "1758"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105594:
+  - testCaseName        : "SI-105594"
+    testCaseDescription : "(NGK - Ungated Scan) (5PS) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "5PS"
+      offerName      : "LIT_AUT_5PS(Al-a-Carte&EVM)"
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+        - productName       : "McFeast"
+          productQuantity   : "1"
+          selectProductCode : "1130"
+          offerPrice        : "2.00"
+
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "4.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+        - tenderType: "exactcash"
+
+SI_105592:
+  - testCaseName        : "SI-105592"
+    testCaseDescription : "(NGK - Manual Entry) (B1G2) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "4PS"
+      offerName      : "LIT_AUT_4PS(Al-a-Carte&EVM)"
+      selectProduct:
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "4.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "takeout"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105591:
+  - testCaseName        : "SI-105591"
+    testCaseDescription : "(NGK - Manual Entry) (4PS) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "4PS"
+      offerName      : "LIT_AUT_4PS(Al-a-Carte&HM)"
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "4.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+        - tenderType: "exactcash"
+
+SI_105589:
+  - testCaseName        : "SI-105589"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "4PS"
+      offerName      : "LIT_AUT_4PS(Al-a-Carte&Drinks)"
+      selectProduct:
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+        - productName       : "Fanta 0,4L"
+          productQuantity   : "1"
+          selectProductCode : "4110"
+          offerPrice        : "1.00"
+        - productName       : "Lättmjölk"
+          productQuantity   : "1"
+          selectProductCode : "4900"
+          offerPrice        : "1.00"
+        - productName       : "Coca-Cola 0,4 L"
+          productQuantity   : "1"
+          selectProductCode : "4010"
+          offerPrice        : "1.00"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105415:
+  - testCaseName        : "SI-105415"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "DOP$"
+      offerName      : "LIT_AUT_PD$(HM)"
+      selectProduct:
+      getProduct:
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "2.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105420:
+  - testCaseName        : "SI-105420"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "DOP$"
+      offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac®"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "1.00"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105432:
+  - testCaseName        : "SI-105432"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "DOP%"
+      offerName      : "LIT_AUT_PD%(Al-a-Carte)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac®"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "10P"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105436:
+  - testCaseName        : "SI-105415"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "DOP%"
+      offerName      : "LIT_AUT_PD%(Drinks)"
+      selectProduct:
+      getProduct:
+        - productName       : "Lättmjölk"
+          productQuantity   : "1"
+          selectProductCode : "4900"
+          offerPrice        : "50P"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105438:
+  - testCaseName        : "SI-105438"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "DOP%"
+      offerName      : "LIT_AUT_PD%(HM)"
+      selectProduct:
+      getProduct:
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "10P"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105441:
+  - testCaseName        : "SI-105441"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "DOP%"
+      offerName      : "LIT_AUT_PD%(Al-a-Carte)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac®"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "10P"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105443:
+  - testCaseName        : "SI-105415"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGO$"
+      offerName      : "LIT_AUT_BOGO$(EVM)"
+      selectProduct:
+        - productName           : "Hamburger"
+          productQuantity       : "1"
+          selectProductCode     : "1000"
+      getProduct:
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "4.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105449:
+  - testCaseName        : "SI-105449"
+    testCaseDescription : "(FC - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "Nuggets"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGO$"
+      offerName      : "LIT_AUT_BOGO$(Nuggets)"
+      selectProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+      getProduct:
+        - productName       : "4 McNuggets"
+          productQuantity   : "1"
+          selectProductCode : "1205"
+          offerPrice        : "2.00"
+          choice: 
+            - choiceName: "Dip Garlic"
+              choiceCode: "1758"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105459:
+  - testCaseName        : "SI-105459"
+    testCaseDescription : "(FC - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGO%"
+      offerName      : "LIT_AUT_BOGO%(HM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "10P"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105453:
+  - testCaseName        : "SI-105453"
+    testCaseDescription : "(NGK - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGO$"
+      offerName      : "LIT_AUT_BOGO$(HM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:  
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "2.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105464:
+  - testCaseName        : "SI-105464"
+    testCaseDescription : "(NGK - Ungated Scan) (BOGO%) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGO%"
+      offerName      : "LIT_AUT_BOGO%(EVM)"
+      selectProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+      getProduct:
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "50P"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105514:
+  - testCaseName        : "SI-105514"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "TOD$"
+      offerName      : "LIT_AUT_TOD$(HM)"
+      selectProduct:
+      getProduct:
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Happy Meal®"
+          updatedCategorySelection: "Happy Meal®"
+          productName             : "Happy Meal® Hamburgare"
+          productQuantity         : "1"
+          MealType                : "Happy Meal® Hamburgare"
+          selectProductCode       : "6102"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+        - productReferenceNumber  : "ProductKey_002"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_003"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount: "2.00"
+
+SI_105527:
+  - testCaseName        : "SI-105527"
+    testCaseDescription : "(NGK - Gated Scan) (BOGA$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGA$"
+      offerName      : "LIT_AUT_BOGA$(Al-a-Carte)"
+      selectProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+      getProduct:  
+        - productName       : "Big Mac"
+          selectProductCode : "1100"
+          productQuantity   : "1"
+          offerPrice        : "2.00"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+        - tenderType: "exactcash"
+
+SI_105530:
+  - testCaseName        : "SI-105530"
+    testCaseDescription : "(FC - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGA$"
+      offerName      : "LIT_AUT_BOGA$(Drinks)"
+      selectProduct:
+        - productName       : "Coca Zero 0,4L"
+          productQuantity   : "1"
+          selectProductCode : "4355"
+      getProduct:
+        - productName       : "Lättmjölk"
+          productQuantity   : "1"
+          selectProductCode : "4900"
+          offerPrice        : "1.00"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105532:
+  - testCaseName        : "SI-105532"
+    testCaseDescription : "(FC - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGA$"
+      offerName      : "LIT_AUT_BOGA$(HM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105533:
+  - testCaseName        : "SI-105533"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGA$"
+      offerName      : "LIT_AUT_BOGA$(EVM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105550:
+  - testCaseName        : "SI-105550"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGA%"
+      offerName      : "LIT_AUT_BOGA%(EVM)"
+      selectProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+      getProduct:
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "15P"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105553:
+  - testCaseName        : "SI-105553"
+    testCaseDescription : "(FC - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "Nuggets"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGA$"
+      offerName      : "LIT_AUT_BOGA%(Nuggets)"
+      selectProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+      getProduct:
+        - productName       : "4 McNuggets"
+          productQuantity   : "1"
+          selectProductCode : "1205"
+          offerPrice        : "20P"
+          choice: 
+            - choiceName: "Dip Garlic"
+              choiceCode: "1758"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105554:
+  - testCaseName        : "SI-105554"
+    testCaseDescription : "(FC - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "BOGA%"
+      offerName      : "LIT_AUT_BOGA%(HM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "10P"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105559:
+  - testCaseName        : "SI-105559"
+    testCaseDescription : "(NGK - Ungated Scan) (B1G2) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "B1G2"
+      offerName      : "LIT_AUT_B1G2(HM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105563:
+  - testCaseName        : "SI-105563"
+    testCaseDescription : "(NGK - Manual Entry) (B1G2) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "B1G2"
+      offerName      : "LIT_AUT_B1G2(EVM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105564:
+  - testCaseName        : "SI-105564"
+    testCaseDescription : "(FC - Ungated Scan) (BOGO$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "B2G1"
+      offerName      : "LIT_AUT_B2G1(Al-a-Carte)"
+      selectProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+      getProduct:  
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105567:
+  - testCaseName        : "SI-105567"
+    testCaseDescription : "(NGK - Gated Scan) (B2G1) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "B2G1"
+      offerName      : "LIT_AUT_B2G1(Drinks)"
+      selectProduct:
+        - productName       : "Regular Apple Juice"
+          productQuantity   : "1"
+          selectProductCode : "4915"
+        - productName       : "Choco Milk"
+          productQuantity   : "1"
+          selectProductCode : "4900"
+      getProduct:  
+        - productName       : "Coca Zero 0,4L"
+          productQuantity   : "1"
+          selectProductCode : "4355"
+          offerPrice        : "1.00"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105569:
+  - testCaseName        : "SI-105569"
+    testCaseDescription : "(NGK - Ungated Scan) (B2G1) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "B2G1"
+      offerName      : "LIT_AUT_B2G1(HM)"
+      selectProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+      getProduct:
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105570:
+  - testCaseName        : "SI-105570"
+    testCaseDescription : "(NGK - Manual Entry) (B2G1) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "B2G1"
+      offerName      : "LIT_AUT_B2G1(EVM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+      getProduct:
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+        - tenderType: "exactcash"
+
+SI_105572:
+  - testCaseName        : "SI-105572"
+    testCaseDescription : "(NGK - Ungated Scan) (2PS) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "2PS"
+      offerName      : "LIT_AUT_2PS(Al-a-Carte&EVM)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac"
+          selectProductCode : "1100"
+          productQuantity   : "1"
+          offerPrice        : "3.00"
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "4.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+        - tenderType: "exactcash"
+
+SI_105575:
+  - testCaseName        : "SI-105575"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "Nuggets"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "2PS"
+      offerName      : "LIT_AUT_2PS(Nuggets)"
+      selectProduct:
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "2.00"
+        - productName       : "4 McNuggets"
+          productQuantity   : "1"
+          selectProductCode : "1205"
+          offerPrice        : "1.00"
+          choice: 
+            - choiceName: "Dip Garlic"
+              choiceCode: "1758"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105576:
+  - testCaseName        : "SI-105576"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "2PS"
+      offerName      : "LIT_AUT_2PS(Al-a-Carte&HM)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "2.00"
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105581:
+  - testCaseName        : "SI-105581"
+    testCaseDescription : "(NGK - Ungated Scan) (3PS) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "3PS"
+      offerName      : "LIT_AUT_3PS(Al-a-Carte&HM)"
+      getProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "1.00"
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+        - productName       : "HM Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Äppelpåse"
+              choiceCode: "1798"
+            - choiceName: "Lättmjölk"
+              choiceCode: "1874"
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "takeout"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105585:
+  - testCaseName        : "SI-105563"
+    testCaseDescription : "(NGK - Manual Entry) (B1G2) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "3PS"
+      offerName      : "LIT_AUT_3PS(Al-a-Carte&EVM" #)"
+      selectProduct:
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "3.00"
+          choice:
+            - choiceName: "God Morgon® Apelsinjuice"
+              choiceCode: "1810"
+            - choiceName: "Äppelklyftor"
+              choiceCode: "1796"
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "takeout"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105586:
+  - testCaseName        : "SI-105586"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "gated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      offerRedeemType: "4PS"
+      offerName      : "LIT_AUT_4PS(Al-a-Carte)"
+      selectProduct:
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+        - productName       : "Chickenburger"
+          productQuantity   : "1"
+          selectProductCode : "1271"
+          offerPrice        : "3.00"  
+
+    np6:
+      products:
+        - productReferenceNumber  : "ProductKey_001"
+          category                : "Produkter"
+          updatedCategorySelection: "Produkter"
+          productName             : "Tasty Bacon"
+          selectProductCode       : "1168"
+          updatedProductName      : "Tasty Bacon"
+          productQuantity         : "1"
+          productEntryType        : "Item"
+          customChoice:
+            - choiceName          : "Tasty-glaze"
+
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+# SI_105413:
+#   - testCaseName        : "SI-105413"
+#     testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+#     executeTest         : "true"
+#     checkInOption       : "FC"
+#     checkOutType        : "counter"
+#     deals:
+#       offerRedeemType: "DOP$"
+#       offerName      : "LIT_AUT_BOGO$(HM)"
+#       selectProduct:
+#       getProduct:
+#         - productName       : "Big Mac"
+#           productQuantity   : "1"
+#           selectProductCode : "1100"
+#           offerPrice        : "2.00"
+
+#     np6:
+#       products:
+#         - productReferenceNumber: "ProductKey_002"
+#           categorySelection     : "Regular Menu"
+#           productName           : "Tasty Cheese"
+#           selectProductCode     : "1033"
+#           updatedProductName    : "Tasty Cheese"
+#           productQuantity       : "1"
+#           productEntryType      : "Item"
+#           selectItemFromPOS     : "true"
+#           customization:
+#             - sectionName        : "NO"
+#               grillType          : "floating"
+#               condiments         :
+#                 - condimentName: "Sallad"
+#                   condimentCode: "1455"
+
+#       checkInType: "TAKEOUT"
+#       tenderSelection:
+#         denomination:
+#           - tenderType: "exactcash"
+
+SI_105445:
+  - testCaseName        : "SI-105445"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    modifyItem          : "true"
+    deals:
+      offerRedeemType: "BOGO$"
+      offerName      : "LIT_AUT_BOGO$(HM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "HM_Hamburgare"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "2.00"
+          smartReminder     : "true"
+          choices:
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+            - choiceName: "L Fanta"
+              choiceCode: "1878"
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Morötter"
+              choiceCode: "3090"
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105456:
+  - testCaseName        : "SI-105456"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    # modifyItem          : "true"
+    deals:
+      offerRedeemType: "BOGO%"
+      offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "McFeast" #"МКЧІКЕН"
+          productQuantity   : "1"
+          selectProductCode : "1130"
+          offerPrice        : "10P"
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash" 
+
+SI_105460:
+  - testCaseName        : "SI-105460"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    # modifyItem          : "true"
+    deals:
+      offerRedeemType: "BOGO%"
+      offerName      : "LIT_AUT_BOGO%(Drinks)"
+      selectProduct:
+        - productName       : "M Cola Zero"
+          productQuantity   : "1"
+          selectProductCode : "4355"
+      getProduct:
+        - productName       : "Lättmjölk"
+          productQuantity   : "1"
+          selectProductCode : "4900"
+          offerPrice        : "50P"
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"      
+
+SI_105463:
+  - testCaseName        : "SI-105463"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    modifyItem          : "true"
+    deals:
+      offerRedeemType: "BOGO%"
+      offerName      : "LIT_AUT_BOGO%(HM)"
+      selectProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+      getProduct:
+        - productName       : "HM_Hamburgare"  #"Hpy chb"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "10P"
+          smartReminder     : "true"
+          choices:
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+            - choiceName: "L Fanta"
+              choiceCode: "1878"
+            - choiceName: "1 Äppelpåse"
+              choiceCode: "1794"
+            - choiceName: "HM Morötter"
+              choiceCode: "1798"
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"   
+
+SI_105510:
+  - testCaseName        : "SI-105510"
+    testCaseDescription : "(FC - Ungated Scan) (TotalOrderDiscount$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    deals:
+      offerRedeemType: "TOD$"
+      offerName      : "LIT_AUT_TOD$(Al-a-Carte)"
+      selectProduct:
+      getProduct:
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+            offerDiscount : "2.00"
+
+SI_105578:
+  - testCaseName        : "SI-105578"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    deals:
+      offerRedeemType: "3PS"
+      offerName      : "LIT_AUT_3PS_(Al-a-Carte)"
+      getProduct:      
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"  
+SI_105582:
+  - testCaseName        : "SI-105582"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    deals:
+      offerRedeemType: "3PS"
+      offerName      : "LIT_AUT_3PS(Drinks)"
+      getProduct:
+        - productName       : "Äppeljuice"
+          productQuantity   : "1"
+          selectProductCode : "4915"
+          offerPrice        : "1.00"
+
+        - productName       : "Lättmjölk"
+          productQuantity   : "1"
+          selectProductCode : "4900"
+          offerPrice        : "1.00"
+
+        - productName       : "M Cola Zero"
+          productQuantity   : "1"
+          selectProductCode : "4355"
+          offerPrice        : "1.00"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"     
+          
+SI_105584:
+  - testCaseName        : "SI-105584"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "HM"
+    modifyItem          : "true"
+    deals:
+      offerRedeemType: "3PS"
+      offerName      : "LIT_AUT_3PS(Al-a-Carte&HM)"
+      getProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburgare"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "HM_Hamburgare"  #"Hpy chb"
+          productQuantity   : "1"
+          selectProductCode : "6102"
+          offerPrice        : "3"
+          smartReminder     : "true"
+          choices:
+            - choiceName: "Leksak"
+              choiceCode: "1905"
+            - choiceName: "L Fanta"
+              choiceCode: "1878"
+            - choiceName: "HM L Pommes"
+              choiceCode: "2001"
+            - choiceName: "HM Morötter"
+              choiceCode: "3090"
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+        # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash" 
+
+SI_105587:
+  - testCaseName        : "SI-105587"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : "EVM"
+    modifyItem          : "true"
+    deals:
+      offerRedeemType: "4PS"
+      offerName      : "LIT_AUT_4PS(Al-a-Carte&EVM)"
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+          
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+        - productName       : "Big Mac &Co"
+          productQuantity   : "1"
+          selectProductCode : "6000"
+          offerPrice        : "3.00"
+          smartReminder     : "true"
+          choices:
+            - choiceName: "M Fanta"
+              choiceCode: "1842"
+            - choiceName: "M Pommes"
+              choiceCode: "1818"
+              optional: "true"
+          
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_105590:
+  - testCaseName        : "SI-105590"
+    testCaseDescription : "(FC - Manual Code Entry) (DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    modifyItem          : "true"
+    deals:
+      offerRedeemType: "4PS"
+      offerName      : "LIT_AUT_4PS(Al-a-Carte&Nuggets)"
+      getProduct:
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "1.00"
+
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+          offerPrice        : "1.00"
+
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "3.00"
+
+        - productName       : "4 McNuggets"
+          productQuantity   : "1"
+          selectProductCode : "1205"
+          offerPrice        : "2.00"
+          smartReminder     : "true"
+          choices: 
+            - choiceName: "Dip Garlic"
+              choiceCode: "1515"
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"  
+
+SI_182859:
+  - testCaseName        : "SI-182859"
+    testCaseDescription : "Verify Tax is applied on discounted amount in CLR offers instead of original amount. (MSE-3780)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    deals:
+      offerRedeemType: "DOP$"
+      offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+      selectProduct:
+      getProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "1.00"
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"    
+
+SI_182876:
+  - testCaseName        : "SI-182876"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    zeroTemplate        : "true"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    deals:
+      offerRedeemType: "2PS"
+      offerName      : "LIT_AUT_2PS(Al-a-Carte)"
+      getProduct:
+        - productName       : "Big Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "0.00"
+        - productName       : "Hamburger"
+          productQuantity   : "1"
+          selectProductCode : "1000"
+          offerPrice        : "0.00"
+
+    np6:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"   
+
+SI_182877:
+  - testCaseName        : "SI-182877"
+    testCaseDescription : "(FC - Manual Code Entry) (BOGO%) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer"
+    executeTest         : "true"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    deals:
+      offerRedeemType: "BOGO%"
+      offerName      : "LIT_AUT_BOGO$(Al-a-Carte)(-1D)"
+      selectProduct:
+        - productName       : "Cheeseburger"
+          productQuantity   : "1"
+          selectProductCode : "1010"
+      getProduct:
+        - productName       : "Big_Mac"
+          productQuantity   : "1"
+          selectProductCode : "1100"
+          offerPrice        : "-1.00"
+          customization:
+            - sectionName    : "NO"
+              grillType      : "floating"
+              condiments     :
+                - condimentName: "Lök, frystorkad"
+                  condimentCode: "1409"
+
+    np6:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          # categorySelection     : "Regular Menu"
+          productName           : "Tasty Cheese"
+          selectProductCode     : "1033"
+          updatedProductName    : "Tasty Cheese"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          selectItemFromPOS     : "true"
+          customization:
+            - sectionName        : "NO"
+              grillType          : "floating"
+              condiments         :
+                - condimentName: "Sallad"
+                  condimentCode: "1455"
+
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"        
+

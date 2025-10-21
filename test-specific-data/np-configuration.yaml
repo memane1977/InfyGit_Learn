@@ -1,0 +1,151 @@
+posScreen:
+    # Grill: { screenName: 'Grill', screenNumber: '199', uniqueButton: '81' }
+    homeFC:       { screenName: 'Lunch (ERC)', screenNumber: '0', uniqueButton: '64' }
+    # homeDT:       { screenName: 'Main Menu(Front Counte)', screenNumber: '1', uniqueButton: '16' }
+    homeOT:       { screenName: 'Lunch (ERC)', screenNumber: '0', uniqueButton: '64' }
+    homeCS:       { screenName: 'Lunch (ERC)', screenNumber: '0', uniqueButton: '64' }
+    Breakfst:     { screenName: 'Frukost - Menyer', screenNumber: '1', uniqueButton: '44' }
+    # McMenu: { screenName: 'McMenu', screenNumber: '20', uniqueButton: '60' }
+    # chicken:      { screenName: 'Chicken', screenNumber: '25', uniqueButton: '24' }
+    # SonstigeAngebote: { screenName: 'SonstigeAngebote', screenNumber: '11', uniqueButton: '79' }
+    # Saucen: { screenName: 'Saucen', screenNumber: '2', uniqueButton: '79' }
+    # Breakfst_2:   { screenName: 'Breakfast 2', screenNumber: '314', uniqueButton: '21' }
+    # Lunch:        { screenName: 'Lunch', screenNumber: '_baseScreenId', uniqueButton: '80' }
+    # Lunch_2:      { screenName: 'Lunch 2', screenNumber: '303', uniqueButton: '22' }
+    # Value:        { screenName: 'McValue', screenNumber: '306', uniqueButton: '23' }
+    # NonFood: { screenName: 'NonFOOD', screenNumber: '77', uniqueButton: '59' }
+    # Coupon: { screenName: 'Coupon', screenNumber: '9', uniqueButton: '59' }
+    # McMenuSmall:  { screenName: 'McMenuSmall', screenNumber: '15', uniqueButton: '19' }
+    # Salads:   { screenName: 'Salads', screenNumber: '602', uniqueButton: '10' }
+    # Drink:   { screenName: 'Drink', screenNumber: '604', uniqueButton: '20' }
+    McCafe:   { screenName: 'McCafe', screenNumber: '300', uniqueButton: '19' }
+    # Dessert: { screenName: 'Dessert', screenNumber: '307', uniqueButton: '26' }
+    # Dessert_2: { screenName: 'Dessert 2', screenNumber: '323', uniqueButton: '26' }
+    # HpyMeal: { screenName: 'Happy Meal', screenNumber: '357', uniqueButton: '1' }
+    happyMlFull: { screenName: 'Happy Meal', screenNumber: '50', uniqueButton: '34'}
+    # B_Parties: { screenName: 'Bday Party', screenNumber: '316', uniqueButton: '27' }
+    # LSM:   { screenName: 'LSM', screenNumber: '317', uniqueButton: '28' }
+    # LSM_2: { screenName: 'LSM 2', screenNumber: '318', uniqueButton: '28' }
+    # Condiments: { screenName: 'Condiments', screenNumber: '312', uniqueButton: '29' }
+    # Gifts: { screenName: 'Gifts', screenNumber: '313', uniqueButton: '29' }
+    # variableTag: { screenName: 'Tag', screenNumber: '7', uniqueButton: '14' }
+    specialFunctions: { screenName: 'Crew Menu', screenNumber: '201', uniqueButton: '3' }
+    tenderMenu: { screenName: 'Tender Menu', screenNumber: '53', uniqueButton: '50' }
+    managerMenu: { screenName: 'Manager Menu', screenNumber: '900', uniqueButton: '3' }
+    managerReports: { screenName: 'Manager Reports', screenNumber: '905', uniqueButton: '3' }
+    managerOptions: { screenName: 'Manager Options Menu', screenNumber: '901', uniqueButton: '3' }
+    mobileOrderPayment: { screenName: 'Mobile Order Payment', screenNumber: '49', uniqueButton: '53' } 
+    MobileOrderhome: { screenName: 'Mobile Order Home', screenNumber: '302', uniqueButton: '21' }
+    recallMobileOrder: { screenName: 'Recall Order By Code', screenNumber: '4010', uniqueButton: '1' }
+    # discountMenu: { screenName: 'Discount Menu', screenNumber: '55', uniqueButton: '11' }
+    # couponMenu: { screenName: 'Coupon Menu', screenNumber: '54', uniqueButton: '11' }
+    softBumpBar: {screenName: 'Software Bump Bar', screenNumber: '906', uniqueButton: '3'}
+    floatingGrillDefault: {screenName: 'Floating Grill', screenNumber: '401', uniqueButton: '10'}
+    makeMeal: {screenName: 'Make Meal', screenNumber: '601', uniqueButton: '1'}
+    floatingSRDrinksMenu: {screenName: 'FL Screen-Drinks', screenNumber: '7160', uniqueButton: '1'}
+    supportMenu: { screenName: 'Support Menu', screenNumber: '903', uniqueButton: '14' }
+    crewMenu: { screenName: 'Employee Menu', screenNumber: '201', uniqueButton: '23' }
+    storeOrder: { screenName: 'Store Order Menu', screenNumber: '51', uniqueButton: '3' }
+    # -------------------------------- screens not defined in RFM Package (screen-db)
+    productMenuScreen:   { screenName: 'Main-Screen', screenNumber: 'X100', uniqueButton: posScreen.productMenuScreen }
+    reportPreview: { screenName: 'Report Preivew', screenNumber: X101, uniqueButton: posScreen.reportPreview }
+    recallByPreview: { screenName: 'Recall By Preivew', screenNumber: X102, uniqueButton: posScreen.recallByPreview }
+    filterScreen: { screenName: 'Recall mobile order ', screenNumber: X103, uniqueButton: posScreen.filterRecallMobileOrder }
+    orderCode: { screenName: 'Recall mobile order ', screenNumber: X104, uniqueButton: posScreen.orderCode }
+    recallOrder: { screenName: 'touch to preview', screenNumber: 'X105', uniqueButton: 'posScreen.recallOrder' }
+    recallCodeScreen: { screenName: 'Recall', screenNumber: 'X106', uniqueButton: 'posScreen.recallCodeScreen' }
+    posPaused: { screenName: 'posBlocked', screenNumber: '200', uniqueButton: '1' }
+    Nuggets: { screenName: 'Nuggets', screenNumber: '359', uniqueButton: '1' }
+    # mobileFunctionsMenu: 56
+    # offersEnterScreen: 4001
+    # employeeMenu: 201
+    # tagID: 7 
+    # floatingSRCanAdds: 566
+    # floatingSRMakeMeal: 650
+
+port: "8123"
+POSList:
+    FC: "POS0001"
+    DTOT: "POS0013"
+    DTCS: "POS0014"
+    MCC: "POS0011"
+    Kiosk: "POS0021"
+
+KVSList:
+    MFYS1: "KVS1001"
+    MFYS2: "KVS1003"
+    OATS1: "KVS1005"
+    OATS2: "KVS1006"
+    ORB: "KVS1013"
+    DTEXPO: "KVS1010"
+    RTM: "KVS1011"
+
+KVSData:
+    posFC: "1{0}"
+    posDTOT: "13{0}"
+    posDTCS: "14{0}"
+    ordercodeFormat: "{0}" #specific to 3po
+    tenderTypeMOP: "Mobile"
+    MFYS1: "MFY Side1"
+    FCEXPO: "FCE Side1"          #"OAT Side 1"
+    ORB: "orb"
+    DTEXPO: "DT"
+    tenderType3PO: "Delivery"
+    Checkin3PO: "Pickup"   #"Table"
+    checkOutType3PO: "Delivery"
+    RTM: "RTM1"
+    checkOutType: "Register"
+
+KvsRecovery:
+    - 01_MFY_1
+    - 03_OAT_1
+    # - KVS1006
+    - KVS1007
+    - KVS1008
+    # - KVS1009
+    # - KVS1011
+
+KvsRecoveryList:
+    MFY: "01_MFY_1"
+    OAT: "03_OAT_1"
+    EXPO: "07_DT_RUN"
+    # DTRUNNER: "KVS1009"
+
+ORBData:
+    orbOrder: "1"
+
+KVSElements:
+    Total: "Total"
+    Stored: "Stored"
+    Paid: "Paid"
+
+TableService:
+    First: "1"
+    Second: "2"
+    Third: "3"
+
+registerNumber:
+  FC: '01'
+  DT: '14'
+
+# properties:
+#     propertyFilePath:
+#         - "C:/NewPos61/PosData/i18n/pos-localmessages_zhCN.properties"
+#     #     - $script( encodeURI("//"+$config("mongo.host")+"/D$/NewPos61/posdata/i18n/chf-messages_de.properties"))
+#     #     - $script( encodeURI("//"+$config("mongo.host")+"/D$/NewPos61/posdata/i18n/chf-messages_en.properties"))
+#     #     - $script( encodeURI("//"+$config("mongo.host")+"/D$/NewPos61/posdata/i18n/pos-messages61_deDE.properties"))
+#     # propertyFilePath2:  $script( encodeURI("//"+$config("mongo.host")+"/D$/NewPos61/posdata/i18n/pos-messages61_de.properties"))
+
+newposReports:
+    newposReportName: "report_save.txt"
+    newposFilePathFC: "C:\\Builds\\SE_DL_B14626\\Out"
+    newposFilePathDT: "C:\\Builds\\SE_DL_B14626\\Out"
+    ddestinationFilePath: "C:\\Automation\\Actors\\Results\\ExecutionResults"
+
+salesPanelHeaderFilePath: "C:/NewPos61/OutPutFiles01/salesPanelHeader.txt"
+
+userCredentials:
+    # NP-Sharp Manager Authentication details
+    posManagerId: "3"
+    posManagerPassword: "3" 
+    CrewID: "3"

@@ -1,0 +1,298 @@
+market:
+  marketName: 'SE-NpSharp'
+  # segment: "IOM"
+  currencySymbol: "kr"
+  calorieSymbol:  "Cal"
+  languageCode: "se_SE"
+  languageName: "Svenska"
+  decimalSeparator: ","
+  # kioskVersion: 'legacy'
+
+  posURLNumber: "8123"
+
+  parentMarket:
+    # - us-r6-ipe
+    # - us-local
+    # - ap-apmea
+
+  default:
+    marketName: 'SE-NpSharp'
+    currencySymbol: "kr"
+    calorieSymbol:  "Cal"
+    languageCode: "se_SE"
+    languageName: "Svenska"
+
+  local:
+    marketName: 'SE-NpSharp'
+    currencySymbol: "kr"
+    calorieSymbol:  "Cal"
+    languageCode: "se_SE"
+    languageName: "Svenska"
+
+phraseAppFileApplicable: false
+
+# option values are ['SOFTBUMPBAR','EMULATOR']
+bumpKvsOrderMethod: "SOFTBUMPBAR"
+
+waitTime:
+  vlow: 1
+  low: 5
+  medium: 8
+  high: 10
+  maxHigh: 170
+
+labels:
+  # # KSharp Labels
+  OrderVerification: "Ihre Bestellung"
+  # # skipLoginPage: "NEJ TAK"
+  skipLoginPage: "CHF_LOYALTY_SKIP_LOGIN_BTN_TITLE\nCHF_LOYALTY_SKIP_LOGIN_BTN_SUBTITLE"
+  PickUpAtCounter: "AFHENT VED KASSEN"
+  RMHCheader: "CHF_DONATION-MODAL_TITLE"
+  EngConf: "Confirm"
+  defautLangConf: "CHF_ENDSESSION_CONFIRM"
+  EngStart: "Start Over"
+  defautLangStart: "CHF_END_SESSION"
+  eatInOther: "Eat here"
+  here: "Tu"
+  toGo: "Mitnehmen"
+  itemOnly: "LÆG I POSEN"
+  makeItMeal: "CHF_POPOVER_MAKE_MEAL"
+  hereToGoPageHeading: "Hur vill du äta?"
+  addToOrder: "Pridať do objednávky" #"CHF_PROMOTION-LOOP_ADD-TO-ORDER"
+  addModifiedMealToOrder: "CHF_LOOP-MEAL_SAVE-CHANGES" #changed
+  outageText: "CHF_SOLD_OUT"
+  productOutageMsg: "OUTAGE"
+  MSG_POPUP_TTL_ONLYTAKEOUT: "Aufmerksamkeit"
+  MSG_POPUP_ONLYTAKEOUT: "Ihre Bestellung enthält Artikel, die nicht an der gewählten Verkaufsart verkauft werden können"
+  # # NewPOS Labels
+  MSG_PROMPTHILO : "Bestellung enthält {0} Produkte, das Limit beträgt {1}. Manager-Karte/ID benötigt."
+  MSG_PROMPTHALO : "Bestellung hat das Limit von  {0} erreicht. Manager-Karte/ID zum fortfahren nötig."
+  CHF_SHORT_LIST_PORTION_GRILL_NONE: "NO"
+  CHF_SHORT_LIST_PORTION_GRILL_ADD: ""
+  # # below parameters are for receipts
+  CHF_PORTION_GRILL_NONE: "NO"
+  CHF_PORTION_GRILL_REGULAR: ""
+  CHF_PORTION_GRILL_LIGHT: ""
+  CHF_PORTION_GRILL_EXTRA: ""
+  MSG_RECEIPT_ONLY: "Only"
+  # ManagerMeal: "Mgr Disc"
+  # Wastepnl: Registering Waste
+  # crewPanelPopup: "Double-click here to see last sale..."
+  # TredBeforeTotal: "Maximale Anzahl von Reduktionen vor Total (3) erreicht. Manager-Karte/ID zum fortfahren benötigt."
+  # TredAfterTotal: "Maximale Anzahl von Reduktionen nach Total (1) erreicht. Manager-Karte/ID zum fortfahren benötigt."
+  Refundpnl: Registering Refund
+  salespnlSkipcar: ORDER EMPTY
+  remoteDrawerChangeError: "Cannot Remote Drawer Change. Sale in progress. Please complete the current order"
+  ReminderMSG: "************** Missing **************"
+  syncDateTime: "Datum/Uhrzeit wurde erfolgreich aktualisiert."
+  skipCarText: "Insert a Skip Car indicator?\nPress Yes or No"
+  customerNickname: Uber Eats
+  notRefundable: There isn't enough Veggie Burger to do refund.
+  rmhcpopup: "CHF_DONATION-MODAL_TITLE"
+  invalidSearchMsg3PO: "We could not find"
+  KVSOff: "OFF"
+  tableServiceMsg: "INDTAST BORDSKILT NUMMER"
+  Warning: "CHF_WARNING-PAYMENT-LOCATION_TITLE"
+  suggestiveHeading: "MÅ VI FORESLÅ?"
+  rmhcSection: "RMHC"
+  customizeHeading: "Prispôsobiť" #changed
+  customChoiceText: "Ihre Änderungen:"
+  customNo: " {CHF_SHORT_LIST_PORTION_GRILL_REMOVE} {0}" #changed
+  offerLimitPopup: "Dieses Angebot kann nur einmalig pro Transaktion eingelöst werden."
+  offerPopup: "Schlagen Sie diese Angebote vor:"
+  offerWarn: "Dieses Angebot gehört einem anderen Kunden und wird auf diese Bestellung nicht angewendet."
+  ContinueOffer: "Ich habs!"
+  MultiOffer: "Sind Sie sich sicher, dass Sie das entfernen wollen"
+  MultiOfferLimit: "Sie haben die in der Bestellung zulässige Höchstzahl an 2 regulären Angeboten überschritten. Was würdest du gern tun?"
+  # MSG_RECEIPT_ONLY: "Nur"
+  InactiveProductPopup: "UKENDT KODE"
+  # ProductOutage: "Offer Has a Outage Product."
+  # posDonation: "1 PRISPEVOK RMHC"
+  # InvalidProductPopup: "Kód vášho kupónu nebol rozpoznaný"
+  # # # # Below section is for Sales Panel Grill Validation
+  GRILL_ONLY: ""
+  GRILL_NO: "UTAN"
+  GRILL_EXTRA: "ADD"
+  orderPreviewText: "Touch an order to preview" #i18n Key not found for this 
+  PayAtCounter: "Betala i kassan"   #i18n Key not found for this 
+  CHF_WARNING-EATING-PAYMENT-LOCATION_CONTINUE: "Continue"
+  TakeAwayADA: "Take Away"
+
+bumpRecovery:
+  backButton: "true"
+  recoveryScreen: "crew"
+  twice: "false"
+
+validationChecklist:
+  MFY: "true"
+  OAT: "true"
+  Receipt: "true"
+  SalesPanel: "true" #for CLR only
+  KVSRecovery: "true"
+  NPRecovery: "true"
+  DiscountReceipt: "true"
+  OfferName: "true"
+  RoundUpPrice: "true"
+
+operational:
+  crewManagerMenuCombined : "false"
+
+RMHCButtonCount: "5"
+
+# all parameters of customer receipt data is mandatory-- if value not available for market , plese keep it ""
+CustomerReceiptData:
+  productTableEndEatIn: "INNEN TOTAL"
+  productTableEndTakeOut: "AUSSEN TOTAL"
+  deliveryTotal: "Delivery Total"
+  cashTendered: "EUR"
+  subtotal: "Zwischensumme"
+  orderID: "HD"
+  headerStart: "RECHNUNG"
+  overringStart: "Uebertippung"
+  headerEnd: "KASSE"
+  WasteMSG: ""
+  productTableStart: "STK BEZEICHNUNG"
+  dlvProductTableStart: "VKP"
+  footerEnd: "Mwst.% BETRAG Mwst."
+  footerEndRefund: ""
+  change: ""
+  WasteTotalTOMsg: "Abfall"
+  WasteTotalEIMsg: "Abfall"
+  RefundTotalTOMsg: "Storno Total"
+  RefundTotalEIMsg: "Storno Total"
+  footerSpecialWaste: "GESAMT"
+  RefundMSG: "STORNO"
+  refund: "Storno Total"
+  overringMSG: "Uebertippung"
+
+# all parameter are mandatory -- if not available for market keep it ""
+ReceiptFormat:
+  body : "{qty} {pname} {price}" 
+  dlvBody: "{qty} {pname} {unit-price} {price} B"
+  overring_body : "{qty} {pname} {unit-price} {price}"
+  discount_body : "{qty} {pname} {unit-price} {price}"
+  grill: "{sec-name} {item-name}" # {price}"
+  choice: ""
+  promo: "{qty} {pname} {pqty} {price}"
+  refundFooter1: "Authorized"
+  refundFooter2: "Unterschrift:_________________________"
+  refundFooter3: "Grund"
+  refundFooter4: "_____________________________"
+  mopFooter: "MOP"
+  footer3PO: "Mjam"
+  discountFooter: "Rabatt:"
+  footer1: "Mwst. Nummer ATU 36975500"
+  footer2: "Mwst.% BETRAG Mwst."
+  overring_footer: "GESAMT"
+  footer3: "" #pending to be developed
+  orderID: "HD {orderCode}"
+  RefundExMSG: "**** STORNO ****"
+  footerEndRefund: "Unterschrift"
+  discountFooterFormat:
+    - '{subtotal} {amount}'
+    - '{tenderType} {amount}'
+    - '{cashTendered} {rounded-amount}'
+    - '{change} {change-amt}'
+    - "{tax} {tax-amt}"
+  tableNumber: ""
+
+pickListData:
+  eatIn: "Eat In"
+  takeOut: "Take Out"
+  header1: "--------------------"
+  order: "Order"
+  title: "**** PICK LIST ****"
+  registerType: "Register"
+  Abholung: "PICK UP"
+  Tent: "TENT"
+  orderNoFormat: "{0}"
+  header:
+    - '{SEP_SL}'
+    - '{orderNumber}'
+    - '{SEP_SL}'
+    - '{storeCity}{storeZipCode}'
+    - '{orderText} {orderNumber}'
+    - '{pickListTitle}'
+    - '{checkIn}'
+  dlvHeader:
+    - '{SEP_SL}'
+    - '{orderNumber}'
+    - '** HD {orderCode} **'
+    - '{SEP_SL}'
+    - 'Customer:{custName}'
+    - '{storeCity}{storeZipCode}'
+    - '{orderText} {orderNumber}'
+    - '{pickListTitle}'
+    - '{checkIn}'
+  redesignHeader:
+    - '{checkIn} Order:1{orderNumber}'
+    - '{SEP_SL}'
+  redesignFooter:
+    - '{SEP_SL}'
+    - '{Abholung}'
+    - '{orderNumber}'
+    - '{SEP_SL}'
+    - '{registerType}'
+  body: "{qty} {pname}"
+
+Recall:
+  unavailableitm: "Ej tillgängliga produkter"
+  # unavailableitm: "Unavailable Items"
+
+KvsData:
+  sideText: "S1"  #"Side 1"
+  orderTenderTypeTO : "Bag" #"AU"
+  orderTenderTypeEI : "Tray" # "IN"
+  orderCheckinTypeTO: "Pickup"
+  orderCheckinTypeEI: "Tent"
+  paymentStatus: "Paid"     #"Bezahlt"
+  overringPaymentStatus: "Übertippt"
+  skipCarPaymentStatus: "Skip Car"
+  insertOrderText: "Insert"
+  swapOrderStatus: "Swap"
+  multiOrderStatus: "Multi order"
+  heldOrder: "Held"
+  recallOrder: "Recall"
+  # New for MOP
+  unattendedTSCheckinType: "Table"
+  attendedCheckinType: ""
+  unattendedCheckinType: "Pickup"
+  curbsideCheckinType: ""
+  curbStallNo : "1"
+
+CustomerloginReceipt:
+  cashierLogin  : "Cashier Login"
+  manager       : "MANAGER: {0}"
+  cashier       : "Cashier : Carl Sagan|79100590"
+  cashierID     : "Operator Id : {0}"
+  baseamount    : "Initial Float : 1,000.00"
+
+skimReceipt:
+  skimHeader  : "Skim"
+  manager     : "MANAGER: {0}"
+  cashier     : "Cashier : Carl Sagan|79100590"
+  cashierID   : "Operator Id : {0}"
+  skimamount  : "Cash : {0}"
+
+SalesPanelData:
+  change: "Change"
+  totalFooterTO: "Total out"
+  totalFooterIN: "Total in"
+  totalPriceFilter: "Cash"
+  discountFilter: "Rabat"
+
+SalesPanelFormat:
+  - "{total} {amount}"
+  - "{cash-tendered} {amount}"
+  - "{change} {change-amt}"
+  - "{order-id}"
+  - "{footer-end}"
+
+SizeSelection:
+  small: "MALA"
+  medium: "STREDNI"
+  large: "VELKA"
+
+# Required for DT order entry generation
+bagItemNames:
+  bagApplicable: "false"

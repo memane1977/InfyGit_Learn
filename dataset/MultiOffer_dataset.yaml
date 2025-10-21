@@ -1,0 +1,360 @@
+SI_146680:
+  - testCaseName        : "SI-146680"
+    testCaseDescription : "(DiscountOffProduct$) Verify that user is able to redeem XXX offer in a restaurant by applying given conditions and Order basket is auto populated with the products which are present in the offer)"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      - offerRedeemType: "BOGO%"
+        offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+        selectProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+        getProduct:
+          - productName       : "McFeast"
+            productQuantity   : "1"
+            selectProductCode : "1130"
+            offerPrice        : "10P"
+
+      - offerRedeemType: "DOP$"
+        offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+        selectProduct:
+        getProduct:
+          - productName           : "Big Mac"
+            productQuantity       : "1"
+            selectProductCode     : "1100"
+            offerPrice            : "1.00"
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_86622:
+  - testCaseName        : "SI-86622"
+    testCaseDescription : "(MultiOffer - NGK) - Verify that customer should be able to scan more than one GMALCLR/Regular offer when the Multiple offer redemption parameter is enable."
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      - offerRedeemType: "BOGO%"
+        offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+        selectProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+        getProduct:
+          - productName       : "Hamburger"
+            productQuantity   : "1"
+            selectProductCode : "1000"
+            offerPrice        : "10P"
+
+      - offerRedeemType: "DOP$"
+        offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+        selectProduct:
+        getProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"   
+            offerPrice        : "1.00" 
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_86624:
+  - testCaseName        : "SI-86624"
+    testCaseDescription : "(MultiOffer - NGK) - Verify that customer should be able to scan more than one GMALCLR/Regular offer when those offer belongs to the same / one single customer ID to one single transaction."
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      - offerRedeemType: "B1G2"
+        offerName      : "LIT_AUT_B1G2(Al-a-Carte)"
+        selectProduct:
+          - productName           : "Big Mac"
+            productQuantity       : "1"
+            selectProductCode     : "1100"
+        getProduct:
+          - productName           : "Hamburger"
+            productQuantity       : "1"
+            selectProductCode     : "1000"
+            offerPrice            : "1.00" 
+          - productName           : "Cheeseburger"
+            productQuantity       : "1"
+            selectProductCode     : "1010"
+            offerPrice            : "1.00"
+
+      - offerRedeemType: "BOGO%"
+        offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+        selectProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+        getProduct:
+          - productName       : "Hamburger"
+            productQuantity   : "1"
+            selectProductCode : "1000"
+            offerPrice        : "10P"
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_86625:
+  - testCaseName        : "SI-86625"
+    testCaseDescription : "(MultiOffer - NGK) - Verify that customer should not be able to scan more than one GMALCLR/Regular offer when those offer belongs to the different customer ID to one single transaction."
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      - offerRedeemType: "2PS"
+        offerName      : "LIT_AUT_2PS(Drinks)"
+        getProduct:
+          - productName       : "Lättmjölk"
+            productQuantity   : "1"
+            selectProductCode : "4900"
+            offerPrice        : "1.00"
+
+          - productName       : "M Cola Zero"
+            productQuantity   : "1"
+            selectProductCode : "4355"
+            offerPrice        : "1.00"
+
+      - offerRedeemType: "DOP$"
+        offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+        selectProduct:
+        getProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+            offerPrice        : "1.00"
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_86628:
+  - testCaseName        : "SI-86628"
+    testCaseDescription : "(MultiOffer - NGK) - Verify that customer should not be able to add/scan GMALCLR/Regular offers if the regular offer parameter value already reach to it's defined limit."
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      - offerRedeemType: "BOGO%"
+        offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+        selectProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+        getProduct:
+          - productName       : "Hamburger"
+            productQuantity   : "1"
+            selectProductCode : "1000"
+            offerPrice        : "10P"
+
+      - offerRedeemType: "DOP$"
+        offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+        selectProduct:
+        getProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"   
+            offerPrice        : "1.00" 
+
+      - offerRedeemType: "B1G2"
+        offerName      : "LIT_AUT_B1G2(Al-a-Carte)"
+        selectProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+        getProduct:
+          - productName       : "Hamburger"
+            productQuantity   : "1"
+            selectProductCode : "1000"
+            offerPrice        : "1.00" 
+
+          - productName       : "Cheeseburger"
+            productQuantity   : "1"
+            selectProductCode : "1010"
+            offerPrice        : "1.00"
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_86633:
+  - testCaseName        : "SI-86633"
+    testCaseDescription : "(MultiOffer - NGK) - Verify that customer should not be able to add/scan GMALCLR/Regular offers if the regular offer parameter value already reach to it's defined limit."
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      - offerRedeemType: "2PS"
+        offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+        selectProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+        getProduct:
+          - productName       : "Hamburger"
+            productQuantity   : "1"
+            selectProductCode : "1000"
+            offerPrice        : "10P"
+
+      - offerRedeemType: "DOP$"
+        offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+        selectProduct:
+        getProduct:
+          - productName      : "Big Mac"
+            productQuantity  : "1"
+            selectProductCod : "1100"
+            offerPrice       : "1.00"
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_86642:
+  - testCaseName        : "SI-86642"
+    testCaseDescription : "(MultiOffer - NGK) - Verify that customer should be able to remove the already added GMALCLR/Regular offers from 'Review my order screen' on NGK"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      - offerRedeemType: "BOGO%"
+        offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+        selectProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+        getProduct:
+          - productName       : "Hamburger"
+            productQuantity   : "1"
+            selectProductCode : "1000"
+            offerPrice        : "10P"
+
+      - offerRedeemType: "DOP$"
+        offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+        selectProduct:
+        getProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+            offerPrice        : "1.00"
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"
+
+SI_86646:
+  - testCaseName        : "SI-86646"
+    testCaseDescription : "(MultiOffer - NGK) - Verify that customer should be able to remove the already added Promotions from 'Review my order screen' on NGK"
+    executeTest         : "true"
+    scantype            : "ungated"
+    checkInOption       : "FC"
+    checkOutType        : "counter"
+    OfferMealType       : ""
+    suggestiveSelling   : "Nej tack"
+    customization       : "true"
+    eatingType          : "Ta med"
+    eatinType           : "takeout"
+    eatingTypeSelection : "before"
+    deals:
+      - offerRedeemType: "BOGO%"
+        offerName      : "LIT_AUT_BOGO%(Al-a-Carte)"
+        selectProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"
+        getProduct:
+          - productName       : "Hamburger"
+            productQuantity   : "1"
+            selectProductCode : "1000"
+            offerPrice        : "10P"
+
+      - offerRedeemType: "DOP$"
+        offerName      : "LIT_AUT_PD$(Al-a-Carte)"
+        selectProduct:
+        getProduct:
+          - productName       : "Big Mac"
+            productQuantity   : "1"
+            selectProductCode : "1100"   
+            offerPrice        : "1.00"
+
+    np6:
+      products:
+      checkInType: "TAKEOUT"
+      tenderSelection:
+        denomination:
+          - tenderType: "exactcash"

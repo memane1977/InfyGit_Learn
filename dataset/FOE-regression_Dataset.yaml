@@ -1,0 +1,623 @@
+Recall:
+  - testCaseName: "SI-88169"
+    testCaseDescription: "3PO - Home Delivery - Verify 3PO order could not be modified when recalled on FC POS"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+HiloHalo:
+- testCaseName: "SI-88274"
+  testCaseDescription: "3PO - Home Delivery - Verify that HILO and HALO limits do not apply on HD orders"
+  executeTest: "true"
+  checkOutType: "counter"
+  checkInOption: "FC"
+  foe:
+    products:
+      - productReferenceNumber: "ProductKey_002"
+        productName           : "Cheeseburgare"
+        selectProductCode     : "1010"
+        productQuantity       : "101"
+        productEntryType      : "Item"
+
+  np6:
+    orderType:  "attended"
+    orderTenderType: "3PO"
+
+NoOffer:
+  - testCaseName: "SI-88168"
+    testCaseDescription: "3PO - Home Delivery - Verify no offer is applied on home delivery order from POS"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+NoPromotion:
+  - testCaseName: "SI-88165"
+    testCaseDescription: "3PO - Home Delivery - Verify no promotion is applied on home delivery orders"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+NoPromo:
+  - testCaseName: "SI-88167"
+    testCaseDescription: "3PO - Home Delivery - Verify no promo item or order is applicable on home delivery orders"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+NoDiscount:
+  - testCaseName: "SI-88164"
+    testCaseDescription: "3PO - Home Delivery - Verify if no discount is allowed on Home delivery orders"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+AutoTender:
+  - testCaseName: "SI-88159"
+    testCaseDescription: "3PO - Home Delivery - Verify when new delivery tender screen is configured the 3PO order could be auto-tendered from that screen on FC"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+HDorderOnPOS:
+  - testCaseName: "SI-88140"
+    testCaseDescription: "3PO - Home Delivery - Verify if home delivery screen shows 3PO orders on POS"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+BackButton:
+  - testCaseName: "SI-88161"
+    testCaseDescription: "3PO - Home Delivery - Verify when new delivery tender screen is configured that the back button functionality works as expected on FC"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+      validateBackButton: "true"
+
+HDSourceCode:
+  - testCaseName: "SI-88272"
+    testCaseDescription: "3PO - Home Delivery - Verify that a HD order shows its source"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+ReinsertInStaggingArea:
+  - testCaseName: "SI-88151"
+    testCaseDescription: "3PO - Home Delivery - Verify 3PO order could be re-inserted to staging area queue on FC POS"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+      validateBackButton: "true"
+
+AutoTenderDT:
+  - testCaseName: "SI-88160"
+    testCaseDescription: "3PO - Home Delivery - Verify when new delivery tender screen is configured the 3PO order could be auto-tendered from that screen on DT"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DTOT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+SI_88274_HILOHALO:
+  - testCaseName: "SI-88274"
+    testCaseDescription: "Verify that HILO and HALO limits do not apply on HD orders"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "101"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+SI_88239_ValueMeal:
+  - testCaseName: "SI-88239"
+    testCaseDescription: "Verify 3PO order could not be converted to auto value  meal when recalled on FC POS"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac &Co"
+          selectProductCode     : "6000"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac &Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          smartReminder         : "true"
+          choices:
+            - choiceSelection : "M Dryck? > M Coca Cola" # 10001007 > 1839
+              choiceCode      : "1839"
+
+            - choiceSelection : "M Tillbehör? > M Pommes" # 10001002 > 1818
+              choiceCode      : "1818"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+SI_88257_CashReport:
+  - testCaseName: "SI-88257"
+    testCaseDescription: "Verify 3PO Order details are displayed in Cash report"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+SI_88266_AccumCashReport:
+  - testCaseName: "SI-88257"
+    testCaseDescription: "Verify 3PO Order details are displayed in Cash report"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+SI_88240_3POkvs:
+  - testCaseName: "SI-88240"
+    testCaseDescription: "Verify 3PO orders are clearly identified on KVS"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+SI_88158_3PODummyProducts:
+  - testCaseName: "SI-88240"
+    testCaseDescription: "3PO Dummy product on KVS"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+SI_88153_3POFCKvsRouting:
+  - testCaseName: "SI-88240"
+    testCaseDescription: "3PO product routing on KVS"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+SI_88157_DTKVS:
+  - testCaseName: "SI-88240"
+    testCaseDescription: "3PO product routing on KVS"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+SI_88255_FC_CashierReport:
+  - testCaseName: "SI-88255"
+    testCaseDescription: "Verify FC Cashier Report"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+SI_88255_CS_CashierReport:
+  - testCaseName: "SI-88255"
+    testCaseDescription: "Verify FC Cashier Report"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+
+BackButtonDT:
+  - testCaseName: "SI-88163"
+    testCaseDescription: "3PO - Home Delivery - Verify when new delivery tender screen is configured that the back button functionality works as expected on DT"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+      validateBackButton: "true"
+
+RecallDT:
+  - testCaseName: "SI-88238"
+    testCaseDescription: "3PO - Home Delivery - Verify 3PO order could not be modified when recalled on DT POS"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+ProductOutage:
+  - testCaseName: "SI-88269"
+    testCaseDescription: "3PO - Product Outage"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Mellan Vatten"
+          selectProductCode     : "4953"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "3PO"
+
+refreshList:
+  - testCaseName: "SI-88273"
+    testCaseDescription: "3PO - Home Delivery - Verify that the refresh list button works on home delivery order recall screen"
+    executeTest: "true"
+    delivery: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType:  "attended"
+      orderTenderType: "3PO"
+      OrderByPreview: "true"

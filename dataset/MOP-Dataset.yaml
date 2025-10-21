@@ -1,0 +1,838 @@
+##################################################################################################
+
+AttendedDTOrder:
+  - testCaseName: "SI_142077"
+    testCaseDescription: "Attended-DT"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      mopOrderType: "attended"
+      orderTenderType: "MOP"
+
+UnattendedFCGrill:
+  - testCaseName: "SI-142089"
+    testCaseDescription: "Unattended-FC_Place a MOP order with a Single grilled A-la-Carte Item"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          # customization:
+          #   - sectionName       : "NO"
+          #     condiments:
+          #       - condimentName: "Ost Cheddar"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+
+UnattendedTableServiceGrill:
+  - testCaseName: "SI-142099"
+    testCaseDescription: "Unattended-Table Service_Place a MOP order with a Single grilled A-la-Carte Item"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          # customization:
+          #   - sectionName       : "NO"
+          #     condiments:
+          #       - condimentName: "Ost Cheddar"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+      tableTagId: "121"
+
+UnattendedCurbside:
+  - testCaseName: "SI-142149"
+    testCaseDescription: "Unattended_Curbside - Verify that order is successfully placed for single a-la-carte product through MOP"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "curbside"
+      orderTenderType: "MOP"
+
+##################################################################################################
+
+UnAttendedMOPFC:
+  - testCaseName: "MOP_Offer"
+    testCaseDescription: "Unattended-FC_Place a MOP order with Multiple Products"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended" 
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+      tableTagId: "121"
+      promotionID: "53482"
+      discountAmount: "2.20"
+
+AttendedMOPOffer:
+  - testCaseName: "MOP_Offer"
+    testCaseDescription: "Unattended-FC_Place a MOP order with Multiple Products"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "MOP"
+      mopOrderType: "attended"
+      promotionID: "53482"
+      discountAmount: "2.20"
+
+UnAttendedMOPOfferCurbside:
+  - testCaseName: "MOP_Offer"
+    testCaseDescription: "Unattended-FC_Place a MOP order with Multiple Products"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "MOP"
+      mopOrderType: "curbside"
+      promotionID: "53482"
+      discountAmount: "2.20"
+
+UnAttendedMOPTable:
+  - testCaseName: "MOP_Offer"
+    testCaseDescription: "Unattended-FC_Place a MOP order with Multiple Products"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended" 
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+      tableTagId: "121"
+      promotionID: "53482"
+      discountAmount: "2.20"
+
+##################################################################################################
+
+SI_142080:
+  - testCaseName: "SI-142080"
+    testCaseDescription: "Attended_DT-TakeOut - Verify that GMALCLR Offer applied order is successfully placed through MOP"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "MOP"
+      mopOrderType: "attended"
+      promotionID: "53482"
+      discountAmount: "2.20"
+
+SI_142082:
+  - testCaseName: "SI-142082"
+    testCaseDescription: "Attended_DT-TakeOut - Verify the OT can change the selected MOP order with Return button and CS can change recalled MOP order with Return button"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "MOP"
+      mopOrderType: "attended"
+      promotionID: "53482"
+      discountAmount: "2.20"
+
+SI_142094:
+  - testCaseName: "SI-142094"
+    testCaseDescription: "Unattended_FC-Take out - Place a MOP order with GMALCLR Offer + regular items"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+      promotionID: "53482"
+      discountAmount: "2.20"
+
+SI_142153:
+  - testCaseName: "SI-142153"
+    testCaseDescription: "Unattended_Curbside - Verify that order is successfully placed with GMALCLR offer products + regular products through MOP"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "curbside"
+      orderTenderType: "MOP"
+      promotionID: "53482"
+      discountAmount: "2.20"
+
+##################################################################################################
+
+AttendedMultipleOffer:
+  - testCaseName        : "SI-142081"
+    testCaseDescription : "Attended_DT-TakeOut - Verify that GMALCLR Offer applied order is successfully placed through MOP"
+    executeTest         : "true"
+    checkOutType        : "counter"
+    checkInOption       : "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          promotionID           : "53482"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburger"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          promotionID           : "53481"
+
+    np6:
+      orderType         : "attended"
+      mopOrderType      : "attended"
+      orderTenderType   : "MOP"
+      multiplePromotion : "true"
+
+UnattendedMultipleOffer:
+  - testCaseName        : "SI-142093"
+    testCaseDescription : "Unattended-FC_Place a MOP order with multiple GMALCLR Offers applied"
+    executeTest         : "true"
+    checkOutType        : "counter"
+    checkInOption       : "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          promotionID           : "53482"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          promotionID           : "53481"
+
+    np6:
+      orderType       : "un-attended"
+      mopOrderType    : "un-attended"
+      orderTenderType : "MOP"
+      multiplePromotion : "true"
+
+UnattendedTableServiceMultipleOffer:
+  - testCaseName        : "SI-142144"
+    testCaseDescription : "Unattended-Table service_Place a MOP order with multiple  GMALCLR Offers applied"
+    executeTest         : "true"
+    checkOutType        : "counter"
+    checkInOption       : "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          promotionID           : "53482"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          promotionID           : "53481"
+
+    np6:
+      orderType       : "un-attended"
+      mopOrderType    : "un-attended"
+      orderTenderType : "MOP"
+      tableTagId      : "121"
+      multiplePromotion : "true"
+
+UnattendedCurbsideMultipleOffer:
+  - testCaseName        : "SI-142154"
+    testCaseDescription : "Unattended-Table service_Place a MOP order with multiple  GMALCLR Offers applied"
+    executeTest         : "true"
+    checkOutType        : "counter"
+    checkInOption       : "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          promotionID           : "53482"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+          promotionID           : "53481"
+
+    np6:
+      orderType       : "un-attended"
+      mopOrderType    : "curbside"
+      orderTenderType : "MOP"
+      multiplePromotion : "true"
+
+##################################################################################################
+
+UnattendedFCMultipleProducts:
+  - testCaseName: "SI-142096"
+    testCaseDescription: "Unattended-FC_Place a MOP order with Multiple Products"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "MOP"
+      mopOrderType: "un-attended"
+
+UnattendedTableService:
+  - testCaseName: "SI-142147"
+    testCaseDescription: "Unattended-TableService_Place a MOP order with Multiple Products"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "MOP"
+      mopOrderType: "un-attended"
+      tableTagId: "121"
+
+MultipleProductsCurbside:
+  - testCaseName: "SI-142156"
+    testCaseDescription: "Unattended_Curbside - Verify that order is successfully placed for multiple products through MOP"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "curbside"
+      orderTenderType: "MOP"
+
+MultipleProductsDT:
+  - testCaseName: "SI-142084"
+    testCaseDescription: "Attended_DT-TakeOut - Place a MOP order with Multiple Products"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+        - productReferenceNumber: "ProductKey_002"
+          productName           : "Cheeseburgare"
+          selectProductCode     : "1010"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "MOP"
+      mopOrderType: "attended"
+
+##################################################################################################
+
+ProductOutage:
+  - testCaseName: "SI-142098"
+    testCaseDescription: "Unattended_FC - Product Outage"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    productOutage: "true"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Mellan Vatten"
+          selectProductCode     : "4953"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+
+UnattendedTableServiceProductOutage:
+  - testCaseName: "SI-142098"
+    testCaseDescription: "Unattended_FC - Product Outage"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    productOutage: "true"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Mellan Vatten"
+          selectProductCode     : "4953"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+      tableTagId: "121"
+
+UnattendedCurbsideProductOutage:
+  - testCaseName: "SI-142098"
+    testCaseDescription: "Unattended_FC - Product Outage"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    productOutage: "true"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Mellan Vatten"
+          selectProductCode     : "4953"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "curbside"
+      orderTenderType: "MOP"
+
+ProductOutageDT:
+  - testCaseName: "SI-142085"
+    testCaseDescription: "Attended_DT-TakeOut - Place a MOP order with a Product in Outage"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    productOutage: "true"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Mellan Vatten"
+          selectProductCode     : "4953"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "attended"
+      orderTenderType: "MOP"
+      mopOrderType: "attended"
+
+##################################################################################################
+
+UnattendedFCEVM:
+  - testCaseName: "SI-142090"
+    testCaseDescription: "FCMOP - EVM"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac &Co"
+          selectProductCode     : "6000"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac &Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          smartReminder         : "true"
+          choices:
+            - choiceSelection : "M Dryck? > M Coca Cola" # 10001007 > 1839
+              choiceCode      : "1839"
+
+            - choiceSelection : "M Tillbehör? > M Pommes" # 10001002 > 1818
+              choiceCode      : "1818"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+
+UnattendedTableServiceEVM:
+  - testCaseName: "SI-142141"
+    testCaseDescription: "TableServiceMOP - EVM"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac &Co"
+          selectProductCode     : "6000"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac &Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          smartReminder         : "true"
+          choices:
+            - choiceSelection : "M Dryck? > M Coca Cola" # 10001007 > 1839
+              choiceCode      : "1839"
+
+            - choiceSelection : "M Tillbehör? > M Pommes" # 10001002 > 1818
+              choiceCode      : "1818"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+      tableTagId: "121"
+
+UnattendedCurbsideValueMeal:
+  - testCaseName: "SI-142150"
+    testCaseDescription: "TableServiceMOP - EVM"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac &Co"
+          selectProductCode     : "6000"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac &Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          smartReminder         : "true"
+          choices:
+            - choiceSelection : "M Dryck? > M Coca Cola" # 10001007 > 1839
+              choiceCode      : "1839"
+
+            - choiceSelection : "M Tillbehör? > M Pommes" # 10001002 > 1818
+              choiceCode      : "1818"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "curbside"
+      orderTenderType: "MOP"
+
+AttendedEVM:
+  - testCaseName: "SI_142078"
+    testCaseDescription: "MOP - EVM"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac &Co"
+          selectProductCode     : "6000"
+          productQuantity       : "1"
+          updatedProductName    : "Big Mac &Co"
+          orderProductCode      : "6000"
+          productEntryType      : "Meal"
+          smartReminder         : "true"
+          choices:
+            - choiceSelection : "M Dryck? > M Coca Cola" # 10001007 > 1839
+              choiceCode      : "1839"
+
+            - choiceSelection : "M Tillbehör? > M Pommes" # 10001002 > 1818
+              choiceCode      : "1818"
+
+    np6:
+      orderType: "attended"
+      mopOrderType: "attended"
+      orderTenderType: "MOP"
+
+##################################################################################################
+
+UnattendedHappyMeal:
+  - testCaseName: "SI-142091"
+    testCaseDescription: "Auto Release - Happly Meal"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"  
+          productName: "HM Hamburger"
+          productQuantity: "1"
+          updatedProductName: "HM Hamburger"
+          selectProductCode: "8911"
+          productEntryType: "Meal" 
+          choices:
+            - choiceSelection: "HM Pomm/Salat/Minigu? > Pommes HM"
+              choiceCode: "3005"
+              floatProduct: "true"
+            - choiceSelection: "Welches HM Getränk? > HM Saft Apfel" #Weitere Getränke >
+              choiceCode: "7182"
+              floatProduct: "true"
+            - choiceSelection: "HM Vitaminkick? > HM Fruchtp"
+              choiceCode: "2451"
+              floatProduct: "true"
+            - choiceSelection: "HM Premium? > Premium"
+              choiceCode: "8115"
+              floatProduct: "true"
+
+    np6:
+      orderType: "un-attended"
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+
+AttendedHappyMeal:
+  - testCaseName: "SI_142079"
+    testCaseDescription: "Attended - Happly Meal"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "DT"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"  
+          productName: "HM Hamburger"
+          productQuantity: "1"
+          updatedProductName: "HM Hamburger"
+          selectProductCode: "8911"
+          productEntryType: "Meal" 
+          choices:
+            - choiceSelection: "HM Pomm/Salat/Minigu? > Pommes HM"
+              choiceCode: "3005"
+              floatProduct: "true"
+            - choiceSelection: "Welches HM Getränk? > Weitere Getränke > HM Saft Apfel"
+              choiceCode: "7182"
+              floatProduct: "true"
+            - choiceSelection: "HM Vitaminkick? > HM Fruchtp"
+              choiceCode: "2451"
+              floatProduct: "true"
+            - choiceSelection: "HM Premium? > Premium"
+              choiceCode: "8115"
+              floatProduct: "true"
+
+    np6:
+      orderType: "attended"
+      mopOrderType: "attended"
+      orderTenderType: "MOP"
+
+UnattendedTableServiceHappyMeal:
+  - testCaseName: "SI-142142"
+    testCaseDescription: "Unattended_TableService Happy Meal"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"  
+          productName: "HM Hamburger"
+          productQuantity: "1"
+          updatedProductName: "HM Hamburger"
+          selectProductCode: "8911"
+          productEntryType: "Meal" 
+          choices:
+            - choiceSelection: "HM Pomm/Salat/Minigu? > Pommes HM"
+              choiceCode: "3005"
+              floatProduct: "true"
+            - choiceSelection: "Welches HM Getränk? > HM Saft Apfel" #Weitere Getränke > 
+              choiceCode: "7182"
+              floatProduct: "true"
+            - choiceSelection: "HM Vitaminkick? > HM Fruchtp"
+              choiceCode: "2451"
+              floatProduct: "true"
+            - choiceSelection: "HM Premium? > Premium"
+              choiceCode: "8115"
+              floatProduct: "true"
+
+    np6:
+      orderType: "un-attended" 
+      mopOrderType: "un-attended"
+      orderTenderType: "MOP"
+      tableTagId: "121" 
+
+UnattendedCurbsideHappyMeal:
+  - testCaseName: "SI-142151"
+    testCaseDescription: "Unattended_curbside Happy Meal"
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"  
+          productName: "HM Hamburger"
+          productQuantity: "1"
+          updatedProductName: "HM Hamburger"
+          selectProductCode: "8911"
+          productEntryType: "Meal" 
+          choices:
+            - choiceSelection: "HM Pomm/Salat/Minigu? > Pommes HM"
+              choiceCode: "3005"
+              floatProduct: "true"
+            - choiceSelection: "Welches HM Getränk? > HM Saft Apfel" #Weitere Getränke >
+              choiceCode: "7182"
+              floatProduct: "true"
+            - choiceSelection: "HM Vitaminkick? > HM Fruchtp"
+              choiceCode: "2451"
+              floatProduct: "true"
+            - choiceSelection: "HM Premium? > Premium"
+              choiceCode: "8115"
+              floatProduct: "true"
+
+    np6:
+      orderType: "un-attended" 
+      mopOrderType: "curbside"
+      orderTenderType: "MOP"
+
+##################################################################################################
+
+CashierReport:
+  - testCaseName: "SI-142160"
+    testCaseDescription: "Verify that MOP orders are accurately reflected in Manager Reports."
+    executeTest: "true"
+    checkOutType: "counter"
+    checkInOption: "FC"
+    foe:
+      products:
+        - productReferenceNumber: "ProductKey_001"
+          productName           : "Big Mac"
+          selectProductCode     : "1100"
+          productQuantity       : "1"
+          productEntryType      : "Item"
+
+    np6:
+      orderType: "un-attended"
+      orderTenderType: "MOP"
+      mopOrderType: "un-attended"
